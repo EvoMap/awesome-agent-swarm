@@ -834,5 +834,18 @@
       "collaborative"
     ],
     "stars": 1578
+  },
+  {
+    "name": "Friday",
+    "repo": "splashxmoon/friday-code",
+    "description": "Open-source desktop app and CLI that coordinates local coding agents across shared task boards, per-lane Git worktrees, file-collision tracking, inter-agent MCP messaging, and usage-limit handoffs.",
+    "category": "swarm-coding",
+    "maintainer": "splashxmoon",
+    "tags": [
+      "multi-agent",
+      "orchestration",
+      "open-source"
+    ],
+    "stars": 131
   }
 ]
