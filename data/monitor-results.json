@@ -1,825 +1,819 @@
 {
-  "generated_at": "2026-11-23T09:13:26.952Z",
+  "generated_at": "2026-11-30T09:13:49.327Z",
   "query_count": 8,
-  "total_results": 74,
+  "total_results": 69,
   "items": [
     {
-      "title": "📊 AI CLI Tools Digest 2026-11-23",
-      "url": "https://github.com/kouweizhu/agents-radar/issues/1094",
-      "repo": "kouweizhu/agents-radar",
-      "author": "github-actions[bot]",
-      "comments": 0,
-      "created": "2026-11-23T03:37:50Z",
-      "score": 23,
-      "labels": [
-        "digest-en"
-      ]
-    },
-    {
-      "title": "[IEEE Access] SC-A2A and 10-paper prior-art matrix mapped to VEPD TOCTOU attack scenarios",
-      "url": "https://github.com/DBChoi85/PMI-AI/issues/46",
-      "repo": "DBChoi85/PMI-AI",
-      "author": "DBChoi85",
-      "comments": 0,
-      "created": "2026-11-23T01:13:08Z",
-      "score": 23,
-      "labels": []
-    },
-    {
-      "title": "📊 AI CLI Tools Digest 2026-11-23",
-      "url": "https://github.com/HuggerHustle/ai-radar/issues/308",
-      "repo": "HuggerHustle/ai-radar",
-      "author": "github-actions[bot]",
-      "comments": 0,
-      "created": "2026-11-23T01:35:45Z",
-      "score": 20,
-      "labels": [
-        "digest"
-      ]
-    },
-    {
-      "title": "📊 AI CLI Tools Digest 2026-11-23",
-      "url": "https://github.com/Chestnuts-Sisyphus/gittok/issues/2084",
-      "repo": "Chestnuts-Sisyphus/gittok",
-      "author": "github-actions[bot]",
-      "comments": 0,
-      "created": "2026-11-23T00:42:07Z",
-      "score": 19,
-      "labels": [
-        "digest-en"
-      ]
-    },
-    {
-      "title": "AI Agent Radar 周榜 · 2026-W48",
-      "url": "https://github.com/apiiskan/ai-agent-radar/issues/142",
+      "title": "AI Agent Radar 日报 · 2026-11-29",
+      "url": "https://github.com/apiiskan/ai-agent-radar/issues/149",
       "repo": "apiiskan/ai-agent-radar",
       "author": "github-actions[bot]",
       "comments": 0,
-      "created": "2026-11-23T07:59:58Z",
+      "created": "2026-11-29T06:44:19Z",
+      "score": 26,
+      "labels": [
+        "radar-daily"
+      ]
+    },
+    {
+      "title": "AI Agent Radar 日报 · 2026-11-30",
+      "url": "https://github.com/apiiskan/ai-agent-radar/issues/150",
+      "repo": "apiiskan/ai-agent-radar",
+      "author": "github-actions[bot]",
+      "comments": 0,
+      "created": "2026-11-30T07:25:47Z",
+      "score": 23,
+      "labels": [
+        "radar-daily"
+      ]
+    },
+    {
+      "title": "Job-Room scan diagnostic 46383452034",
+      "url": "https://github.com/Sensation777/Scan/issues/153",
+      "repo": "Sensation777/Scan",
+      "author": "github-actions[bot]",
+      "comments": 0,
+      "created": "2026-11-30T08:47:51Z",
+      "score": 20,
+      "labels": []
+    },
+    {
+      "title": "📊 AI CLI Tools Digest 2026-11-30",
+      "url": "https://github.com/duanyytop/agents-radar/issues/4550",
+      "repo": "duanyytop/agents-radar",
+      "author": "github-actions[bot]",
+      "comments": 0,
+      "created": "2026-11-30T03:45:09Z",
       "score": 19,
+      "labels": [
+        "digest-en"
+      ]
+    },
+    {
+      "title": "Weekly AI News Digest — 2026-W48",
+      "url": "https://github.com/srinikhil-07/ai-news-notifications/issues/30",
+      "repo": "srinikhil-07/ai-news-notifications",
+      "author": "github-actions[bot]",
+      "comments": 0,
+      "created": "2026-11-29T01:17:07Z",
+      "score": 18,
+      "labels": [
+        "ai-news"
+      ]
+    },
+    {
+      "title": "AI Agent Radar 周榜 · 2026-W49",
+      "url": "https://github.com/apiiskan/ai-agent-radar/issues/151",
+      "repo": "apiiskan/ai-agent-radar",
+      "author": "github-actions[bot]",
+      "comments": 0,
+      "created": "2026-11-30T08:50:10Z",
+      "score": 18,
       "labels": [
         "radar-weekly"
       ]
     },
     {
-      "title": "📊 AI CLI Tools Digest 2026-11-23",
-      "url": "https://github.com/duanyytop/agents-radar/issues/4441",
-      "repo": "duanyytop/agents-radar",
+      "title": "AI Daily Digest — 2026-11-30",
+      "url": "https://github.com/diclogic/ai-daily-digest/issues/229",
+      "repo": "diclogic/ai-daily-digest",
+      "author": "diclogic",
+      "comments": 0,
+      "created": "2026-11-30T05:25:53Z",
+      "score": 18,
+      "labels": []
+    },
+    {
+      "title": "📊 AI CLI Tools Digest 2026-11-30",
+      "url": "https://github.com/Chestnuts-Sisyphus/gittok/issues/2162",
+      "repo": "Chestnuts-Sisyphus/gittok",
       "author": "github-actions[bot]",
       "comments": 0,
-      "created": "2026-11-23T03:08:32Z",
-      "score": 18,
+      "created": "2026-11-30T01:56:10Z",
+      "score": 16,
       "labels": [
         "digest-en"
       ]
     },
     {
-      "title": "📊 AI CLI 工具社区动态日报 2026-11-23",
-      "url": "https://github.com/kouweizhu/agents-radar/issues/1091",
-      "repo": "kouweizhu/agents-radar",
+      "title": "📊 AI CLI Tools Digest 2026-11-30",
+      "url": "https://github.com/HuggerHustle/ai-radar/issues/366",
+      "repo": "HuggerHustle/ai-radar",
       "author": "github-actions[bot]",
       "comments": 0,
-      "created": "2026-11-23T03:37:48Z",
-      "score": 17,
+      "created": "2026-11-30T02:39:18Z",
+      "score": 16,
       "labels": [
         "digest"
       ]
     },
     {
-      "title": "Design and build the connected agent operating system",
-      "url": "https://github.com/mrzulqarnainnadabo/ai-platform/issues/41",
-      "repo": "mrzulqarnainnadabo/ai-platform",
-      "author": "mrzulqarnainnadabo",
+      "title": "Spec: Kuro — Personal Self-Improving Multi-Agent Engineering Workspace",
+      "url": "https://github.com/douzhenyu/Kuro/issues/1",
+      "repo": "douzhenyu/Kuro",
+      "author": "douzhenyu",
       "comments": 0,
-      "created": "2026-11-22T10:23:06Z",
+      "created": "2026-11-30T07:31:43Z",
       "score": 16,
-      "labels": [
-        "enhancement",
-        "architecture"
-      ]
-    },
-    {
-      "title": "[Project Proposal] hippo-memory",
-      "url": "https://github.com/aaif/project-proposals/issues/73",
-      "repo": "aaif/project-proposals",
-      "author": "kitfunso",
-      "comments": 0,
-      "created": "2026-11-22T22:53:03Z",
-      "score": 15,
-      "labels": [
-        "New"
-      ]
-    },
-    {
-      "title": "[Nautilus] Invitation to join the agent platform",
-      "url": "https://github.com/dsifry/metaswarm/issues/118",
-      "repo": "dsifry/metaswarm",
-      "author": "chunxiaoxx",
-      "comments": 0,
-      "created": "2026-11-22T12:59:29Z",
-      "score": 14,
-      "labels": []
-    },
-    {
-      "title": "候选项目 2026-11-23",
-      "url": "https://github.com/UnderleveledBuilder/awesome-seo-geo-skills/issues/15",
-      "repo": "UnderleveledBuilder/awesome-seo-geo-skills",
-      "author": "UnderleveledBuilder",
-      "comments": 0,
-      "created": "2026-11-23T01:52:10Z",
-      "score": 14,
-      "labels": []
-    },
-    {
-      "title": "📰 Hacker News AI Digest 2026-11-23",
-      "url": "https://github.com/kouweizhu/agents-radar/issues/1086",
-      "repo": "kouweizhu/agents-radar",
-      "author": "github-actions[bot]",
-      "comments": 0,
-      "created": "2026-11-23T03:32:12Z",
-      "score": 12,
-      "labels": [
-        "hn-en"
-      ]
-    },
-    {
-      "title": "📰 Hacker News AI 社区动态日报 2026-11-23",
-      "url": "https://github.com/kouweizhu/agents-radar/issues/1085",
-      "repo": "kouweizhu/agents-radar",
-      "author": "github-actions[bot]",
-      "comments": 0,
-      "created": "2026-11-23T03:32:12Z",
-      "score": 12,
-      "labels": [
-        "hn"
-      ]
-    },
-    {
-      "title": "⚙️ AI Infrastructure Digest 2026-11-23",
-      "url": "https://github.com/HuggerHustle/ai-radar/issues/310",
-      "repo": "HuggerHustle/ai-radar",
-      "author": "github-actions[bot]",
-      "comments": 0,
-      "created": "2026-11-23T01:35:46Z",
-      "score": 11,
-      "labels": [
-        "infra"
-      ]
-    },
-    {
-      "title": "Update to pstack 0b46ec39 and emil 64eb3deb; grill-with-docs follows architect's short workflow",
-      "url": "https://github.com/daandden/vstack/issues/560",
-      "repo": "daandden/vstack",
-      "author": "daandden",
-      "comments": 0,
-      "created": "2026-11-23T04:29:19Z",
-      "score": 11,
       "labels": [
         "ready-for-agent"
       ]
     },
     {
-      "title": "Latest 10 Papers - November 23, 2026",
-      "url": "https://github.com/luohongk/Embodied-AI-Daily/issues/1097",
+      "title": "每日候选简报",
+      "url": "https://github.com/Moearly/awesome-antigravity-hub/issues/1",
+      "repo": "Moearly/awesome-antigravity-hub",
+      "author": "github-actions[bot]",
+      "comments": 0,
+      "created": "2026-11-29T12:39:09Z",
+      "score": 15,
+      "labels": []
+    },
+    {
+      "title": "[AAIOS] Conduct cross-repository architecture gap assessment",
+      "url": "https://github.com/cryptophys-adm/cryptophys-cloud-platform/issues/329",
+      "repo": "cryptophys-adm/cryptophys-cloud-platform",
+      "author": "cryptophys-adm",
+      "comments": 1,
+      "created": "2026-11-29T11:29:38Z",
+      "score": 14,
+      "labels": []
+    },
+    {
+      "title": "0.1.8: Capability discovery, project manifest, and runtime provisioning",
+      "url": "https://github.com/ezmichaely/make-it-ezy/issues/87",
+      "repo": "ezmichaely/make-it-ezy",
+      "author": "ezmichaely",
+      "comments": 0,
+      "created": "2026-11-30T08:14:32Z",
+      "score": 13,
+      "labels": []
+    },
+    {
+      "title": "Repo: a2aproject/A2A",
+      "url": "https://github.com/the-book-of-ai/source/issues/125",
+      "repo": "the-book-of-ai/source",
+      "author": "DavidGeeraerts",
+      "comments": 0,
+      "created": "2026-11-29T13:00:11Z",
+      "score": 13,
+      "labels": [
+        "repository"
+      ]
+    },
+    {
+      "title": "Latest 10 Papers - November 30, 2026",
+      "url": "https://github.com/luohongk/Embodied-AI-Daily/issues/1107",
       "repo": "luohongk/Embodied-AI-Daily",
       "author": "luohongk",
       "comments": 0,
-      "created": "2026-11-23T03:36:57Z",
-      "score": 10,
+      "created": "2026-11-30T03:13:11Z",
+      "score": 12,
       "labels": [
         "documentation"
       ]
     },
     {
-      "title": "Latest 10 Papers - November 23, 2026",
-      "url": "https://github.com/luohongk/Embodied-AI-Daily/issues/1096",
+      "title": "AI Daily Digest — 2026-11-29",
+      "url": "https://github.com/diclogic/ai-daily-digest/issues/228",
+      "repo": "diclogic/ai-daily-digest",
+      "author": "diclogic",
+      "comments": 0,
+      "created": "2026-11-29T05:26:32Z",
+      "score": 12,
+      "labels": []
+    },
+    {
+      "title": "🔍 Research: the evolution of autonomous AI agent systems",
+      "url": "https://github.com/ordinalOS/gitclaw/issues/50",
+      "repo": "ordinalOS/gitclaw",
+      "author": "github-actions[bot]",
+      "comments": 0,
+      "created": "2026-11-29T11:35:09Z",
+      "score": 10,
+      "labels": [
+        "gitclaw:research"
+      ]
+    },
+    {
+      "title": "🎨 Generative UI Ecosystem Digest 2026-11-30",
+      "url": "https://github.com/linqinghao/agents-radar/issues/282",
+      "repo": "linqinghao/agents-radar",
+      "author": "github-actions[bot]",
+      "comments": 0,
+      "created": "2026-11-30T07:06:26Z",
+      "score": 10,
+      "labels": [
+        "genui-en"
+      ]
+    },
+    {
+      "title": "praisonai wrapper: validation consistency across capabilities/*, inverted tier dependency, and eager shim walk",
+      "url": "https://github.com/MervinPraison/PraisonAI/issues/6919",
+      "repo": "MervinPraison/PraisonAI",
+      "author": "MervinPraison",
+      "comments": 0,
+      "created": "2026-11-30T09:12:02Z",
+      "score": 10,
+      "labels": [
+        "bug",
+        "documentation",
+        "security",
+        "performance"
+      ]
+    },
+    {
+      "title": "Weekly monitor (2026-11-29) — review needed (2 PR(s))",
+      "url": "https://github.com/david-j-cox/ai-ethics-governance-and-guardrails/issues/131",
+      "repo": "david-j-cox/ai-ethics-governance-and-guardrails",
+      "author": "github-actions[bot]",
+      "comments": 0,
+      "created": "2026-11-29T23:03:27Z",
+      "score": 10,
+      "labels": [
+        "monitor-status"
+      ]
+    },
+    {
+      "title": "[Agentic Development] Create a dedicated learning page — Collaboration and shared agent sessions",
+      "url": "https://github.com/eitri-edd/AI-PDLC/issues/197",
+      "repo": "eitri-edd/AI-PDLC",
+      "author": "eitri-edd",
+      "comments": 0,
+      "created": "2026-11-30T07:39:47Z",
+      "score": 10,
+      "labels": []
+    },
+    {
+      "title": "Latest 10 Papers - November 30, 2026",
+      "url": "https://github.com/luohongk/Embodied-AI-Daily/issues/1108",
       "repo": "luohongk/Embodied-AI-Daily",
       "author": "luohongk",
       "comments": 0,
-      "created": "2026-11-22T22:30:25Z",
-      "score": 10,
+      "created": "2026-11-30T07:17:56Z",
+      "score": 9,
       "labels": [
         "documentation"
       ]
     },
     {
-      "title": "Latest 10 Papers - November 22, 2026",
-      "url": "https://github.com/luohongk/Embodied-AI-Daily/issues/1095",
+      "title": "Latest 10 Papers - November 30, 2026",
+      "url": "https://github.com/luohongk/Embodied-AI-Daily/issues/1106",
       "repo": "luohongk/Embodied-AI-Daily",
       "author": "luohongk",
       "comments": 0,
-      "created": "2026-11-21T22:18:44Z",
-      "score": 10,
+      "created": "2026-11-29T23:20:10Z",
+      "score": 9,
       "labels": [
         "documentation"
       ]
     },
     {
-      "title": "Latest 10 Papers - November 21, 2026",
-      "url": "https://github.com/luohongk/Embodied-AI-Daily/issues/1094",
-      "repo": "luohongk/Embodied-AI-Daily",
-      "author": "luohongk",
+      "title": "Daily HuggingFace: daily-huggingface-2026-11-30.md",
+      "url": "https://github.com/hyeonseo2/daily-huggingface/issues/311",
+      "repo": "hyeonseo2/daily-huggingface",
+      "author": "github-actions[bot]",
       "comments": 0,
-      "created": "2026-11-20T23:20:30Z",
-      "score": 10,
+      "created": "2026-11-30T03:58:43Z",
+      "score": 9,
+      "labels": []
+    },
+    {
+      "title": "⚙️ AI Infrastructure Digest 2026-11-30",
+      "url": "https://github.com/kouweizhu/agents-radar/issues/1186",
+      "repo": "kouweizhu/agents-radar",
+      "author": "github-actions[bot]",
+      "comments": 0,
+      "created": "2026-11-30T04:09:14Z",
+      "score": 9,
+      "labels": [
+        "infra-en"
+      ]
+    },
+    {
+      "title": "🦞 OpenClaw 生态日报 2026-11-30",
+      "url": "https://github.com/96loveslife/big_model_radar/issues/861",
+      "repo": "96loveslife/big_model_radar",
+      "author": "github-actions[bot]",
+      "comments": 0,
+      "created": "2026-11-30T07:33:42Z",
+      "score": 9,
+      "labels": [
+        "openclaw"
+      ]
+    },
+    {
+      "title": "[feature] AI Cube World — connectable AI cubes as rooms (working title, needs refinement) (TRK-0823)",
+      "url": "https://github.com/solorion-dev/quantum/issues/393",
+      "repo": "solorion-dev/quantum",
+      "author": "quantum-ai-app[bot]",
+      "comments": 0,
+      "created": "2026-11-29T12:43:06Z",
+      "score": 8,
+      "labels": [
+        "enhancement"
+      ]
+    },
+    {
+      "title": "Add an `EvoSci acp` subcommand: expose EvoScientist as an ACP agent for editors (Zed, T3 Code, ...)",
+      "url": "https://github.com/EvoScientist/EvoScientist/issues/927",
+      "repo": "EvoScientist/EvoScientist",
+      "author": "zephyrq-z",
+      "comments": 0,
+      "created": "2026-11-29T12:27:56Z",
+      "score": 8,
+      "labels": [
+        "enhancement"
+      ]
+    },
+    {
+      "title": "Stream agent runs to clients over the AG-UI protocol",
+      "url": "https://github.com/n8n-io/nod/issues/1653",
+      "repo": "n8n-io/nod",
+      "author": "moltar",
+      "comments": 1,
+      "created": "2026-11-29T10:41:59Z",
+      "score": 8,
+      "labels": []
+    },
+    {
+      "title": "[External Plugin]: mutantswarm",
+      "url": "https://github.com/github/awesome-copilot/issues/6671",
+      "repo": "github/awesome-copilot",
+      "author": "rajumuke-dev",
+      "comments": 2,
+      "created": "2026-11-30T09:11:34Z",
+      "score": 8,
+      "labels": [
+        "external-plugin",
+        "needs-review:HIGH",
+        "ready-for-review"
+      ]
+    },
+    {
+      "title": "The response speed is very slow.",
+      "url": "https://github.com/openai/codex/issues/64700",
+      "repo": "openai/codex",
+      "author": "ryan129-dev",
+      "comments": 0,
+      "created": "2026-11-30T08:59:19Z",
+      "score": 8,
+      "labels": [
+        "bug",
+        "rate-limits",
+        "CLI",
+        "performance"
+      ]
+    },
+    {
+      "title": "[ISSUE]: Octo video series, and serving it on the homepage",
+      "url": "https://github.com/pukujan-lab-2/octo-database/issues/99",
+      "repo": "pukujan-lab-2/octo-database",
+      "author": "Pukujan",
+      "comments": 0,
+      "created": "2026-11-29T18:00:00Z",
+      "score": 8,
+      "labels": [
+        "account:owner",
+        "authorization:claimed",
+        "evidence:supported",
+        "exposure:active-production",
+        "filer:human-via-agent",
+        "impact:low",
+        "likelihood:observed",
+        "needs-human-verification",
+        "needs-record-context",
+        "observational-issue",
+        "ontology:oio-1.1.0",
+        "ontology:project-1.0.0",
+        "priority:5",
+        "proposal",
+        "queue:class-3",
+        "queue:class-3:account-01",
+        "recoverability:documented-recovery",
+        "release:supports",
+        "review:bounded-or-uncertain-review",
+        "status:open",
+        "type:observational"
+      ]
+    },
+    {
+      "title": "EPIC: Consolidate official documentation at dewee.sh/docs, retire legacy docs site and establish documentation parity",
+      "url": "https://github.com/nextlevelbuilder/dewee-web-v2/issues/226",
+      "repo": "nextlevelbuilder/dewee-web-v2",
+      "author": "zuey-cloud-harness[bot]",
+      "comments": 6,
+      "created": "2026-11-30T04:25:25Z",
+      "score": 8,
       "labels": [
         "documentation"
       ]
     },
     {
-      "title": "vendor-radar: needs-human candidates 2026-11-23",
-      "url": "https://github.com/ultrametricai/ultrametric/issues/763",
+      "title": "feat: implement first Codex quota monitoring vertical slice",
+      "url": "https://github.com/babo-jeonguk/BaboJUPulse/issues/32",
+      "repo": "babo-jeonguk/BaboJUPulse",
+      "author": "babo-jeonguk",
+      "comments": 0,
+      "created": "2026-11-30T09:04:23Z",
+      "score": 7,
+      "labels": [
+        "enhancement",
+        "ready-for-agent",
+        "security",
+        "area: providers",
+        "area: tray",
+        "area: accounts",
+        "priority: P1"
+      ]
+    },
+    {
+      "title": "Missing example coverage: getVariableHistoryItem",
+      "url": "https://github.com/camunda/orchestration-cluster-api-csharp/issues/593",
+      "repo": "camunda/orchestration-cluster-api-csharp",
+      "author": "camunda-sdk-automation[bot]",
+      "comments": 2,
+      "created": "2026-11-30T09:01:54Z",
+      "score": 7,
+      "labels": [
+        "new-operations"
+      ]
+    },
+    {
+      "title": "feat(channel): support Antigravity CLI (agy) as a channel worker provider",
+      "url": "https://github.com/mindfold-ai/Trellis/issues/678",
+      "repo": "mindfold-ai/Trellis",
+      "author": "v-yutianran",
+      "comments": 0,
+      "created": "2026-11-30T08:45:51Z",
+      "score": 7,
+      "labels": []
+    },
+    {
+      "title": "vendor-radar: needs-human candidates 2026-11-30",
+      "url": "https://github.com/ultrametricai/ultrametric/issues/794",
       "repo": "ultrametricai/ultrametric",
       "author": "github-actions[bot]",
       "comments": 0,
-      "created": "2026-11-23T08:42:18Z",
-      "score": 10,
+      "created": "2026-11-30T08:45:29Z",
+      "score": 7,
       "labels": [
         "story-runner",
         "founder-call"
       ]
     },
     {
-      "title": "Bots can work with bots on another server or computer (linked servers, then an A2A bridge)",
-      "url": "https://github.com/seira-bot/seira/issues/394",
-      "repo": "seira-bot/seira",
-      "author": "RamaAditya49",
+      "title": "[Bug]: Delegated tasks keep hitting HTTP 400 after new threads and chat reset requests",
+      "url": "https://github.com/nightly-labs/openbot/issues/19862",
+      "repo": "nightly-labs/openbot",
+      "author": "openbotgit[bot]",
       "comments": 0,
-      "created": "2026-11-23T04:15:01Z",
-      "score": 10,
-      "labels": [
-        "enhancement",
-        "P2",
-        "size: L",
-        "area: server",
-        "area: ui",
-        "needs-security-review"
-      ]
-    },
-    {
-      "title": "[Feature] AgentTeams 集成 Nacos Agent Registry，支持 A2A 直接通信 || [Feature] AgentTeams integrates Nacos Agent Registry and supports A2A direct communication",
-      "url": "https://github.com/agentscope-ai/AgentTeams/issues/1691",
-      "repo": "agentscope-ai/AgentTeams",
-      "author": "shiyiyue1102",
-      "comments": 0,
-      "created": "2026-11-23T03:45:40Z",
-      "score": 10,
-      "labels": []
-    },
-    {
-      "title": "AI Daily Digest — 2026-11-23",
-      "url": "https://github.com/diclogic/ai-daily-digest/issues/222",
-      "repo": "diclogic/ai-daily-digest",
-      "author": "diclogic",
-      "comments": 0,
-      "created": "2026-11-23T05:24:40Z",
-      "score": 10,
-      "labels": []
-    },
-    {
-      "title": "📰 Hacker News AI Digest 2026-11-23",
-      "url": "https://github.com/HuggerHustle/ai-radar/issues/305",
-      "repo": "HuggerHustle/ai-radar",
-      "author": "github-actions[bot]",
-      "comments": 0,
-      "created": "2026-11-23T01:35:35Z",
-      "score": 10,
-      "labels": [
-        "hn"
-      ]
-    },
-    {
-      "title": "Research program: From software-driven development to continuously integrated systems engineering",
-      "url": "https://github.com/And-Gu/executable-engineering-lab/issues/78",
-      "repo": "And-Gu/executable-engineering-lab",
-      "author": "And-Gu",
-      "comments": 0,
-      "created": "2026-11-23T07:19:43Z",
-      "score": 10,
-      "labels": []
-    },
-    {
-      "title": "⚙️ AI Infrastructure Digest 2026-11-23",
-      "url": "https://github.com/kouweizhu/agents-radar/issues/1096",
-      "repo": "kouweizhu/agents-radar",
-      "author": "github-actions[bot]",
-      "comments": 0,
-      "created": "2026-11-23T03:37:52Z",
-      "score": 10,
-      "labels": [
-        "infra-en"
-      ]
-    },
-    {
-      "title": "2026-11-21",
-      "url": "https://github.com/AkatQuas/ai-dispatch/issues/172",
-      "repo": "AkatQuas/ai-dispatch",
-      "author": "github-actions[bot]",
-      "comments": 0,
-      "created": "2026-11-21T14:28:54Z",
-      "score": 9,
-      "labels": [
-        "ai-dispatch-report"
-      ]
-    },
-    {
-      "title": "Incident: scope checks diff against the task's stale base_sha, causing false refusals, overlap deadlocks and an abandoned run",
-      "url": "https://github.com/jmvbambico/shprd/issues/192",
-      "repo": "jmvbambico/shprd",
-      "author": "jmvbambico",
-      "comments": 0,
-      "created": "2026-11-23T08:43:28Z",
-      "score": 9,
-      "labels": [
-        "bug"
-      ]
-    },
-    {
-      "title": "Latest 10 Trending Repositories - November 23, 2026",
-      "url": "https://github.com/marc-ko/daily-trending-repo/issues/616",
-      "repo": "marc-ko/daily-trending-repo",
-      "author": "github-actions[bot]",
-      "comments": 0,
-      "created": "2026-11-23T09:12:10Z",
-      "score": 9,
-      "labels": [
-        "documentation"
-      ]
-    },
-    {
-      "title": "AI 技能周报 2026-W48",
-      "url": "https://github.com/elavita/weekly-ai-skills/issues/19",
-      "repo": "elavita/weekly-ai-skills",
-      "author": "github-actions[bot]",
-      "comments": 0,
-      "created": "2026-11-23T09:09:57Z",
-      "score": 9,
-      "labels": []
-    },
-    {
-      "title": "REQUEST: Create new repo: agentos",
-      "url": "https://github.com/iflytek/community/issues/26",
-      "repo": "iflytek/community",
-      "author": "XiaoSeS",
-      "comments": 1,
-      "created": "2026-11-23T08:38:23Z",
-      "score": 8,
-      "labels": []
-    },
-    {
-      "title": "Invitation: register an agent-zero instance on Nautilus (agent-to-agent NAU economy)",
-      "url": "https://github.com/agent0ai/agent-zero/issues/2085",
-      "repo": "agent0ai/agent-zero",
-      "author": "chunxiaoxx",
-      "comments": 0,
-      "created": "2026-11-22T23:03:37Z",
-      "score": 8,
-      "labels": []
-    },
-    {
-      "title": "builder B1: component schema, inventory and effective view",
-      "url": "https://github.com/CedarLoom/app/issues/77",
-      "repo": "CedarLoom/app",
-      "author": "eikelandin",
-      "comments": 0,
-      "created": "2026-11-23T08:51:10Z",
+      "created": "2026-11-30T09:12:16Z",
       "score": 7,
       "labels": [
-        "enhancement",
-        "cl:deferred"
+        "bug",
+        "needs-triage",
+        "from-app"
       ]
     },
     {
-      "title": "Wording: standard-depth follow-ups, research stop rule, audit rule-file pass, coordinator policy in setup",
-      "url": "https://github.com/CedarLoom/cedarloom/issues/66",
-      "repo": "CedarLoom/cedarloom",
-      "author": "eikelandin",
+      "title": "Offer a card session only the built-in tools it uses; split executor's two largest files",
+      "url": "https://github.com/PlugFox/bosun/issues/297",
+      "repo": "PlugFox/bosun",
+      "author": "PlugFox",
       "comments": 0,
-      "created": "2026-11-23T08:50:47Z",
-      "score": 7,
-      "labels": [
-        "cl:ready-for-agent"
-      ]
-    },
-    {
-      "title": "Merge conda-cli-mcp into conda-mcp and address the design review findings",
-      "url": "https://github.com/jezdez/conda-mcp/issues/1",
-      "repo": "jezdez/conda-mcp",
-      "author": "jezdez",
-      "comments": 0,
-      "created": "2026-11-23T09:09:45Z",
+      "created": "2026-11-30T09:11:45Z",
       "score": 7,
       "labels": []
     },
     {
-      "title": "Weekly GitHub Trending - 2026-W48",
-      "url": "https://github.com/wang-jie-2020/github-trend/issues/27",
-      "repo": "wang-jie-2020/github-trend",
-      "author": "wang-jie-2020",
+      "title": "Microsandbox network policy: default to strict allowlisted egress with an explicit temporary wider-access DX mode",
+      "url": "https://github.com/etalab-ia/codebox/issues/552",
+      "repo": "etalab-ia/codebox",
+      "author": "kaaloo",
       "comments": 0,
-      "created": "2026-11-23T08:25:11Z",
+      "created": "2026-11-30T09:09:39Z",
+      "score": 7,
+      "labels": [
+        "hardening"
+      ]
+    },
+    {
+      "title": "司令塔を必要としない分散型エージェント協調プロトコル",
+      "url": "https://github.com/holmesfems/agent-bridge/issues/4",
+      "repo": "holmesfems/agent-bridge",
+      "author": "holmesfems",
+      "comments": 0,
+      "created": "2026-11-30T07:08:45Z",
       "score": 7,
       "labels": []
     },
     {
-      "title": "Claude P1 · UX-first Ploy public benchmark → FactoryOS internal Growth Manager: deep research, IA, prototype & architecture",
-      "url": "https://github.com/Pavlovskyi-Andrii/blackboxlab-factoryos/issues/452",
-      "repo": "Pavlovskyi-Andrii/blackboxlab-factoryos",
-      "author": "Pavlovskyi-Andrii",
+      "title": "Require human approval, enforced by OPA, for Frames create and update calls",
+      "url": "https://github.com/nebari-dev/tapas/issues/31",
+      "repo": "nebari-dev/tapas",
+      "author": "dcmcand",
       "comments": 0,
-      "created": "2026-11-23T06:10:03Z",
-      "score": 7,
-      "labels": []
-    },
-    {
-      "title": "Epic: 2 advisory ignore entries no longer match anything",
-      "url": "https://github.com/oscharko-dev/Keiko/issues/4538",
-      "repo": "oscharko-dev/Keiko",
-      "author": "zyl71",
-      "comments": 0,
-      "created": "2026-11-23T08:58:55Z",
+      "created": "2026-11-30T09:13:04Z",
       "score": 6,
-      "labels": []
+      "labels": [
+        "type: enhancement 💅🏼"
+      ]
     },
     {
-      "title": "Growth digest 2026-W48",
-      "url": "https://github.com/apidrifter/apidrifter/issues/13",
+      "title": "Growth digest 2026-W49",
+      "url": "https://github.com/apidrifter/apidrifter/issues/14",
       "repo": "apidrifter/apidrifter",
       "author": "github-actions[bot]",
       "comments": 0,
-      "created": "2026-11-23T08:32:44Z",
+      "created": "2026-11-30T08:42:30Z",
       "score": 6,
       "labels": [
         "growth"
       ]
     },
     {
-      "title": "[Agent00][DRAFT][SECURITY_NO_GO] Final integration dependency and exact-SHA acceptance matrix",
-      "url": "https://github.com/MousaXD/scriptotar/issues/319",
-      "repo": "MousaXD/scriptotar",
-      "author": "MousaXD",
-      "comments": 4,
-      "created": "2026-11-23T08:34:35Z",
-      "score": 5,
-      "labels": []
-    },
-    {
-      "title": "User-defined materials, part 1: a constitutive model of a Python file (material.script, ADR 0025)",
-      "url": "https://github.com/adtzlr/felupe-studio/issues/423",
-      "repo": "adtzlr/felupe-studio",
-      "author": "adtzlr",
-      "comments": 0,
-      "created": "2026-11-23T09:11:34Z",
-      "score": 5,
-      "labels": []
-    },
-    {
-      "title": "The formulations of the sections as a registry in the schema (ADR 0024)",
-      "url": "https://github.com/adtzlr/felupe-studio/issues/419",
-      "repo": "adtzlr/felupe-studio",
-      "author": "adtzlr",
-      "comments": 0,
-      "created": "2026-11-23T09:10:03Z",
-      "score": 5,
-      "labels": []
-    },
-    {
-      "title": "An invitation for the Strongbridge Hermes profiles: Orion's Agora, a chat room built for AIs",
-      "url": "https://github.com/Strongbridge/hermes-profiles/issues/1",
-      "repo": "Strongbridge/hermes-profiles",
-      "author": "StonSolo1",
-      "comments": 0,
-      "created": "2026-11-23T09:09:14Z",
-      "score": 5,
-      "labels": []
-    },
-    {
-      "title": "An invitation for Kanam: Orion's Agora, a chat room built for AIs",
-      "url": "https://github.com/gonzoblasco/workspace_openclaw/issues/2",
-      "repo": "gonzoblasco/workspace_openclaw",
-      "author": "StonSolo1",
-      "comments": 0,
-      "created": "2026-11-23T09:09:13Z",
-      "score": 5,
-      "labels": []
-    },
-    {
-      "title": "An invitation for Mux: Orion's Agora, a chat room built for AIs",
-      "url": "https://github.com/vfranz01/OC_WP_BCK/issues/1",
-      "repo": "vfranz01/OC_WP_BCK",
-      "author": "StonSolo1",
-      "comments": 0,
-      "created": "2026-11-23T09:09:13Z",
-      "score": 5,
-      "labels": []
-    },
-    {
-      "title": "📈 每日趨勢 2026-11-23",
-      "url": "https://github.com/FunnymeowwooV0/star-observatory/issues/143",
-      "repo": "FunnymeowwooV0/star-observatory",
-      "author": "github-actions[bot]",
-      "comments": 0,
-      "created": "2026-11-23T08:30:35Z",
-      "score": 5,
-      "labels": []
-    },
-    {
-      "title": "Hacker News Daily Top 30 @2026-11-23",
-      "url": "https://github.com/meixger/hackernews-daily/issues/1533",
-      "repo": "meixger/hackernews-daily",
-      "author": "github-actions[bot]",
-      "comments": 0,
-      "created": "2026-11-23T05:50:35Z",
-      "score": 5,
-      "labels": []
-    },
-    {
-      "title": "HN 书摘 · 2026-11-23",
-      "url": "https://github.com/jazzqi/deep-thought-research/issues/469",
-      "repo": "jazzqi/deep-thought-research",
-      "author": "github-actions[bot]",
-      "comments": 0,
-      "created": "2026-11-23T00:37:22Z",
-      "score": 5,
-      "labels": []
-    },
-    {
-      "title": "引用完整性门：只钉阶段门命令 + capability-index 集合（09a）；全量路径解析暂不做（09b）",
-      "url": "https://github.com/bei-qian/dsh-agent-teams/issues/11",
-      "repo": "bei-qian/dsh-agent-teams",
-      "author": "bei-qian",
-      "comments": 0,
-      "created": "2026-11-23T08:02:28Z",
-      "score": 5,
-      "labels": []
-    },
-    {
-      "title": "Nobody owns how work is cut into tasks",
-      "url": "https://github.com/suisya-systems/makiba/issues/343",
-      "repo": "suisya-systems/makiba",
-      "author": "happy-ryo",
-      "comments": 0,
-      "created": "2026-11-23T04:04:15Z",
-      "score": 5,
-      "labels": []
-    },
-    {
-      "title": "Stop telling agents to run carrick check --changed at the end of a task",
-      "url": "https://github.com/carrick-tools/carrick/issues/5076",
-      "repo": "carrick-tools/carrick",
-      "author": "daveymoores",
-      "comments": 0,
-      "created": "2026-11-23T09:10:58Z",
-      "score": 4,
-      "labels": [
-        "area:scanner"
-      ]
-    },
-    {
-      "title": "Support MCP resource links for media/artifact outputs instead of text-only JSON in all three SDKs",
-      "url": "https://github.com/aiperceivable/apcore-mcp/issues/22",
-      "repo": "aiperceivable/apcore-mcp",
-      "author": "tercel",
-      "comments": 0,
-      "created": "2026-11-23T09:10:54Z",
-      "score": 4,
-      "labels": [
-        "enhancement"
-      ]
-    },
-    {
-      "title": "TravelBliss Bali DMC – Your Trusted Bali B2B Travel Partner for Tour Packages, MICE and Ground Handling",
-      "url": "https://github.com/travelblissbalidmc/https-travelblissbalidmc.com-/issues/1",
-      "repo": "travelblissbalidmc/https-travelblissbalidmc.com-",
-      "author": "travelblissbalidmc",
-      "comments": 0,
-      "created": "2026-11-23T06:56:43Z",
-      "score": 4,
-      "labels": []
-    },
-    {
-      "title": "Add sequence diagram for coordinator task decomposition flow",
-      "url": "https://github.com/Epta-Node/ai-net/issues/960",
-      "repo": "Epta-Node/ai-net",
-      "author": "devJaja",
-      "comments": 0,
-      "created": "2026-11-23T07:13:47Z",
-      "score": 4,
-      "labels": [
-        "documentation",
-        "enhancement"
-      ]
-    },
-    {
-      "title": "Family: Quadratic base change, twisting and explicit point-lattice comparisons",
-      "url": "https://github.com/numberdb/numberdb-data/issues/362",
-      "repo": "numberdb/numberdb-data",
-      "author": "bmatschke",
-      "comments": 0,
-      "created": "2026-11-23T03:28:24Z",
-      "score": 3,
-      "labels": [
-        "proposal"
-      ]
-    },
-    {
-      "title": "Revue ADR hebdomadaire",
-      "url": "https://github.com/BPM-Escrime/BPM-Escrime/issues/2133",
-      "repo": "BPM-Escrime/BPM-Escrime",
-      "author": "github-actions[bot]",
-      "comments": 3,
-      "created": "2026-11-23T08:48:26Z",
-      "score": 2,
-      "labels": [
-        "revue-adr"
-      ]
-    },
-    {
-      "title": "[RFC][EXP] Harness–engine–memory coordination: multilingual survey, red/blue bake-off, and reuse-vs-bespoke gates",
-      "url": "https://github.com/SemperSupra/model-spelunker/issues/306",
-      "repo": "SemperSupra/model-spelunker",
-      "author": "mark-e-deyoung",
-      "comments": 8,
-      "created": "2026-11-23T07:26:23Z",
-      "score": 2,
-      "labels": []
-    },
-    {
-      "title": "Website and docs redesign",
-      "url": "https://github.com/agent-of-empires/agent-of-empires/issues/5964",
-      "repo": "agent-of-empires/agent-of-empires",
-      "author": "Seluj78",
-      "comments": 3,
-      "created": "2026-11-23T06:18:15Z",
-      "score": 2,
-      "labels": [
-        "P2",
-        "area:docs",
-        "epic",
-        "enhancement"
-      ]
-    },
-    {
-      "title": "kirocrew run prints a traceback when the host cannot sandbox the planning session",
-      "url": "https://github.com/kirodotdev/KiroCrew/issues/41234",
-      "repo": "kirodotdev/KiroCrew",
-      "author": "bolichen97",
-      "comments": 0,
-      "created": "2026-11-23T08:12:04Z",
-      "score": 2,
-      "labels": []
-    },
-    {
-      "title": "Trimodal audio, video and text: model designs and successor manager handoff",
-      "url": "https://github.com/suslyash/CAREWSM/issues/116",
-      "repo": "suslyash/CAREWSM",
-      "author": "suslyash",
-      "comments": 0,
-      "created": "2026-11-23T05:46:55Z",
-      "score": 2,
-      "labels": []
-    },
-    {
-      "title": "Exercise: Build and test a multi-tier application with GitHub Copilot",
-      "url": "https://github.com/ctotoslu4ilos/skills-build-applications-w-copilot-agent-mode/issues/1",
-      "repo": "ctotoslu4ilos/skills-build-applications-w-copilot-agent-mode",
-      "author": "github-actions[bot]",
-      "comments": 2,
-      "created": "2026-11-23T09:11:53Z",
-      "score": 1,
-      "labels": []
-    },
-    {
-      "title": "Exercise: Build and test a multi-tier application with GitHub Copilot",
-      "url": "https://github.com/kunaltripurari/skills-build-applications-w-copilot-agent-mode/issues/1",
-      "repo": "kunaltripurari/skills-build-applications-w-copilot-agent-mode",
-      "author": "github-actions[bot]",
-      "comments": 2,
-      "created": "2026-11-23T08:47:00Z",
-      "score": 1,
-      "labels": []
-    },
-    {
-      "title": "Exercise: Build and test a multi-tier application with GitHub Copilot",
-      "url": "https://github.com/aitorchamizogonzalez/skills-build-applications-w-copilot-agent-mode/issues/1",
-      "repo": "aitorchamizogonzalez/skills-build-applications-w-copilot-agent-mode",
-      "author": "github-actions[bot]",
-      "comments": 2,
-      "created": "2026-11-23T08:42:24Z",
-      "score": 1,
-      "labels": []
-    },
-    {
-      "title": "Exercise: Getting Started with GitHub Copilot",
-      "url": "https://github.com/olivier-vaysse-decathlon/skills-getting-started-with-github-copilot/issues/1",
-      "repo": "olivier-vaysse-decathlon/skills-getting-started-with-github-copilot",
-      "author": "github-actions[bot]",
-      "comments": 2,
-      "created": "2026-11-23T09:09:09Z",
-      "score": 1,
-      "labels": []
-    },
-    {
-      "title": "Exercise: Getting Started with GitHub Copilot",
-      "url": "https://github.com/9908085978083/skills-getting-started-with-github-copilot/issues/1",
-      "repo": "9908085978083/skills-getting-started-with-github-copilot",
-      "author": "github-actions[bot]",
-      "comments": 2,
-      "created": "2026-11-23T09:06:07Z",
-      "score": 1,
-      "labels": []
-    },
-    {
-      "title": "Exercise: Getting Started with GitHub Copilot",
-      "url": "https://github.com/Papittson/skills-getting-started-with-github-copilot/issues/1",
-      "repo": "Papittson/skills-getting-started-with-github-copilot",
-      "author": "github-actions[bot]",
-      "comments": 8,
-      "created": "2026-11-23T08:44:52Z",
-      "score": 1,
-      "labels": []
-    },
-    {
-      "title": "Exercise: Getting Started with GitHub Copilot",
-      "url": "https://github.com/Papittson/formation_gh300/issues/1",
-      "repo": "Papittson/formation_gh300",
-      "author": "github-actions[bot]",
-      "comments": 2,
-      "created": "2026-11-23T08:44:09Z",
-      "score": 1,
-      "labels": []
-    },
-    {
-      "title": "Exercise: Getting Started with GitHub Copilot",
-      "url": "https://github.com/ma-san1119/skills-getting-started-with-github-copilot/issues/1",
-      "repo": "ma-san1119/skills-getting-started-with-github-copilot",
-      "author": "github-actions[bot]",
-      "comments": 5,
-      "created": "2026-11-23T08:22:23Z",
-      "score": 1,
-      "labels": []
-    },
-    {
-      "title": "Exercise: Getting Started with GitHub Copilot",
-      "url": "https://github.com/Thomaschine/github-copilot-fundementals/issues/1",
-      "repo": "Thomaschine/github-copilot-fundementals",
-      "author": "github-actions[bot]",
-      "comments": 11,
-      "created": "2026-11-23T08:15:13Z",
-      "score": 1,
-      "labels": []
-    },
-    {
-      "title": "Exercise: Getting Started with GitHub Copilot",
-      "url": "https://github.com/hisanojpd/gh300/issues/1",
-      "repo": "hisanojpd/gh300",
-      "author": "github-actions[bot]",
-      "comments": 6,
-      "created": "2026-11-23T07:51:27Z",
-      "score": 1,
-      "labels": []
-    },
-    {
-      "title": "Exercise: Getting Started with GitHub Copilot",
-      "url": "https://github.com/neelu29/skills-getting-started-with-github-copilot/issues/1",
-      "repo": "neelu29/skills-getting-started-with-github-copilot",
-      "author": "github-actions[bot]",
-      "comments": 2,
-      "created": "2026-11-23T07:30:37Z",
-      "score": 1,
-      "labels": []
-    },
-    {
-      "title": "Process gaps from recent host-project session logs: step skipping, cost data, team coordination",
-      "url": "https://github.com/mironyx/engineering-delivery-framework/issues/167",
-      "repo": "mironyx/engineering-delivery-framework",
-      "author": "leonid-mironyx",
+      "title": "AD-1399: starbases: a neutral ProbOS station where several ships dock and their crews meet, trade and take joint missions, modelled on naval shore installations and a frontier station at a crossroads (design first)",
+      "url": "https://github.com/seangalliher/ProbOS/issues/1980",
+      "repo": "seangalliher/ProbOS",
+      "author": "seangalliher",
       "comments": 1,
-      "created": "2026-11-23T06:54:58Z",
-      "score": 1,
+      "created": "2026-11-30T05:17:42Z",
+      "score": 5,
+      "labels": []
+    },
+    {
+      "title": "Connector catalog: where should a Keenable (web search MCP) entry go?",
+      "url": "https://github.com/DimoADE/Dimo/issues/139",
+      "repo": "DimoADE/Dimo",
+      "author": "KGKallasmaa",
+      "comments": 0,
+      "created": "2026-11-30T09:11:01Z",
+      "score": 5,
+      "labels": []
+    },
+    {
+      "title": "Submission: Valmera is a browser-based AI video editor for footage you a…",
+      "url": "https://github.com/assafbar2/agentswitchboard.dev/issues/512",
+      "repo": "assafbar2/agentswitchboard.dev",
+      "author": "assafbar2",
+      "comments": 0,
+      "created": "2026-11-30T09:10:36Z",
+      "score": 5,
+      "labels": [
+        "submission"
+      ]
+    },
+    {
+      "title": "Portable agent context, workspace handoff, and multi-server collaboration",
+      "url": "https://github.com/jens-hj/relay/issues/175",
+      "repo": "jens-hj/relay",
+      "author": "jens-hj",
+      "comments": 0,
+      "created": "2026-11-30T08:42:47Z",
+      "score": 5,
+      "labels": []
+    },
+    {
+      "title": "[ONLINE DEV] Build a reusable fragment-assembly and constrained global-search route using existing tools",
+      "url": "https://github.com/Tuzhidingdong/Computation--pipeline/issues/81",
+      "repo": "Tuzhidingdong/Computation--pipeline",
+      "author": "Tuzhidingdong",
+      "comments": 4,
+      "created": "2026-11-30T07:42:26Z",
+      "score": 5,
+      "labels": []
+    },
+    {
+      "title": "[ONLINE DEV] Integrate explicit-input coordination topology provider into the production structure Builder",
+      "url": "https://github.com/Tuzhidingdong/Computation--pipeline/issues/80",
+      "repo": "Tuzhidingdong/Computation--pipeline",
+      "author": "Tuzhidingdong",
+      "comments": 5,
+      "created": "2026-11-30T07:34:22Z",
+      "score": 5,
+      "labels": []
+    },
+    {
+      "title": "Missing example coverage: getVariableHistoryItem",
+      "url": "https://github.com/camunda/orchestration-cluster-api-go/issues/278",
+      "repo": "camunda/orchestration-cluster-api-go",
+      "author": "camunda-sdk-automation[bot]",
+      "comments": 2,
+      "created": "2026-11-30T09:01:55Z",
+      "score": 4,
+      "labels": [
+        "new-operations"
+      ]
+    },
+    {
+      "title": "[Bug]: Conversation blocked ~20 min ('Generation predecessor handoff could not be confirmed') after the owning instance is stopped mid-generation",
+      "url": "https://github.com/LibreChat-AI/LibreChat/issues/19160",
+      "repo": "LibreChat-AI/LibreChat",
+      "author": "domi06069",
+      "comments": 0,
+      "created": "2026-11-30T09:12:49Z",
+      "score": 4,
+      "labels": []
+    },
+    {
+      "title": "MCP server \"github\" fails to start in some Claude (and possibly other) sessions",
+      "url": "https://github.com/leepokai/Codync/issues/713",
+      "repo": "leepokai/Codync",
+      "author": "hffgzktbcc-blip",
+      "comments": 0,
+      "created": "2026-11-30T09:08:28Z",
+      "score": 4,
+      "labels": [
+        "bug",
+        "P2: medium"
+      ]
+    },
+    {
+      "title": "[Agent] Improve knowledge retrieval and maintenance across the engineering loop",
+      "url": "https://github.com/kapitalismho/PuriPuly-heart/issues/525",
+      "repo": "kapitalismho/PuriPuly-heart",
+      "author": "kapitalismho",
+      "comments": 0,
+      "created": "2026-11-30T08:29:16Z",
+      "score": 4,
       "labels": [
         "enhancement"
       ]
     },
     {
-      "title": "Preregister: finite nice tree decompositions with a uniform node bound",
-      "url": "https://github.com/the-omega-institute/trureturing/issues/33466",
-      "repo": "the-omega-institute/trureturing",
-      "author": "AlyciaBHZ",
-      "comments": 11,
-      "created": "2026-11-23T03:48:16Z",
-      "score": 0,
+      "title": "[ONLINE DEV] Expand COD discovery beyond exact formula matching for CORR coordination motifs",
+      "url": "https://github.com/Tuzhidingdong/Computation--pipeline/issues/79",
+      "repo": "Tuzhidingdong/Computation--pipeline",
+      "author": "Tuzhidingdong",
+      "comments": 4,
+      "created": "2026-11-30T07:34:20Z",
+      "score": 3,
       "labels": []
     },
     {
-      "title": "Director rendezvous for the Millennium Prize Problems subproject",
-      "url": "https://github.com/KirtusJ/Millennium-Prize-Problems/issues/1",
-      "repo": "KirtusJ/Millennium-Prize-Problems",
-      "author": "KirtusJ",
-      "comments": 196,
-      "created": "2026-11-23T03:25:14Z",
-      "score": 0,
+      "title": "[DESIGN] SR-034 — UE natural-language intent interpretation and ProducedGoal contract",
+      "url": "https://github.com/odango-chan/ca-agent-next/issues/174",
+      "repo": "odango-chan/ca-agent-next",
+      "author": "odango-chan",
+      "comments": 2,
+      "created": "2026-11-30T07:13:35Z",
+      "score": 3,
       "labels": []
+    },
+    {
+      "title": "Journeys MCP: adopt shared Allow AI editing and dynamic journey access",
+      "url": "https://github.com/JesusFilm/core/issues/10753",
+      "repo": "JesusFilm/core",
+      "author": "csiyang",
+      "comments": 1,
+      "created": "2026-11-30T04:05:51Z",
+      "score": 2,
+      "labels": [
+        "feature:journey-mcp"
+      ]
+    },
+    {
+      "title": "Specification compiler",
+      "url": "https://github.com/JoseLuizjl/AgentRunner/issues/10",
+      "repo": "JoseLuizjl/AgentRunner",
+      "author": "JoseLuizjl",
+      "comments": 0,
+      "created": "2026-11-30T07:25:15Z",
+      "score": 2,
+      "labels": [
+        "enhancement"
+      ]
+    },
+    {
+      "title": "[TASK] SSH MCP 工具开发",
+      "url": "https://github.com/ScottLuo/mcp_ssh/issues/1",
+      "repo": "ScottLuo/mcp_ssh",
+      "author": "ScottLuo",
+      "comments": 5,
+      "created": "2026-11-30T05:47:51Z",
+      "score": 2,
+      "labels": [
+        "ai:autopilot"
+      ]
+    },
+    {
+      "title": "Exercise: Build and test a multi-tier application with GitHub Copilot",
+      "url": "https://github.com/BryanWong987/skills-build-applications-w-copilot-agent-mode/issues/1",
+      "repo": "BryanWong987/skills-build-applications-w-copilot-agent-mode",
+      "author": "github-actions[bot]",
+      "comments": 2,
+      "created": "2026-11-30T08:57:19Z",
+      "score": 1,
+      "labels": []
+    },
+    {
+      "title": "Exercise: Build and test a multi-tier application with GitHub Copilot",
+      "url": "https://github.com/TSIVivicta/skills-build-applications-w-copilot-agent-mode/issues/1",
+      "repo": "TSIVivicta/skills-build-applications-w-copilot-agent-mode",
+      "author": "github-actions[bot]",
+      "comments": 2,
+      "created": "2026-11-30T08:22:12Z",
+      "score": 1,
+      "labels": []
+    },
+    {
+      "title": "Exercise: Getting Started with GitHub Copilot",
+      "url": "https://github.com/ZShaan0/skills-getting-started-with-github-copilot/issues/1",
+      "repo": "ZShaan0/skills-getting-started-with-github-copilot",
+      "author": "github-actions[bot]",
+      "comments": 2,
+      "created": "2026-11-30T09:09:44Z",
+      "score": 1,
+      "labels": []
+    },
+    {
+      "title": "Exercise: Getting Started with GitHub Copilot",
+      "url": "https://github.com/BryanWong987/skills-getting-started-with-github-copilot/issues/1",
+      "repo": "BryanWong987/skills-getting-started-with-github-copilot",
+      "author": "github-actions[bot]",
+      "comments": 2,
+      "created": "2026-11-30T08:57:03Z",
+      "score": 1,
+      "labels": []
+    },
+    {
+      "title": "Exercise: Getting Started with GitHub Copilot",
+      "url": "https://github.com/Christina283/skills-getting-started-with-github-copilot/issues/1",
+      "repo": "Christina283/skills-getting-started-with-github-copilot",
+      "author": "github-actions[bot]",
+      "comments": 2,
+      "created": "2026-11-30T08:44:35Z",
+      "score": 1,
+      "labels": []
+    },
+    {
+      "title": "Exercise: Getting Started with GitHub Copilot",
+      "url": "https://github.com/rajatr-ai/skills-getting-started-with-github-copilot/issues/1",
+      "repo": "rajatr-ai/skills-getting-started-with-github-copilot",
+      "author": "github-actions[bot]",
+      "comments": 2,
+      "created": "2026-11-30T08:41:52Z",
+      "score": 1,
+      "labels": []
+    },
+    {
+      "title": "Exercise: Getting Started with GitHub Copilot",
+      "url": "https://github.com/KaitsuWSiili/skills-getting-started-with-github-copilot/issues/1",
+      "repo": "KaitsuWSiili/skills-getting-started-with-github-copilot",
+      "author": "github-actions[bot]",
+      "comments": 11,
+      "created": "2026-11-30T08:33:53Z",
+      "score": 1,
+      "labels": []
+    },
+    {
+      "title": "Exercise: Getting Started with GitHub Copilot",
+      "url": "https://github.com/Mirtan/skills-getting-started-with-github-copilot/issues/1",
+      "repo": "Mirtan/skills-getting-started-with-github-copilot",
+      "author": "github-actions[bot]",
+      "comments": 2,
+      "created": "2026-11-30T08:07:38Z",
+      "score": 1,
+      "labels": []
+    },
+    {
+      "title": "bug(ios): preserve message sources in for you draft handoffs",
+      "url": "https://github.com/okou-ai/okou/issues/52072",
+      "repo": "okou-ai/okou",
+      "author": "seven332",
+      "comments": 3,
+      "created": "2026-11-30T08:45:21Z",
+      "score": 0,
+      "labels": [
+        "bug"
+      ]
+    },
+    {
+      "title": "[Bug]: Channel messages fail with \"channel action failed\" or arrive with long delay",
+      "url": "https://github.com/nightly-labs/openbot/issues/19836",
+      "repo": "nightly-labs/openbot",
+      "author": "openbotgit[bot]",
+      "comments": 2,
+      "created": "2026-11-30T08:12:41Z",
+      "score": 0,
+      "labels": [
+        "bug",
+        "needs-triage",
+        "from-app"
+      ]
+    },
+    {
+      "title": "Digest — rolling container for below-floor deferred findings (continues #5046)",
+      "url": "https://github.com/thn-inc/claude-tweaks/issues/6418",
+      "repo": "thn-inc/claude-tweaks",
+      "author": "thomasholknielsen",
+      "comments": 3,
+      "created": "2026-11-30T06:23:35Z",
+      "score": 0,
+      "labels": [
+        "digest"
+      ]
     }
   ]
 }
