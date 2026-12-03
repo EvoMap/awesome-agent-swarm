@@ -187,6 +187,7 @@ Guardrails, policy engines, and governance frameworks for multi-agent systems.
 - [GPTSwarm: Language Agents as Optimizable Graphs](https://arxiv.org/abs/2402.16823) (ICML'24) - Graph-based optimization of agent collaboration topologies.
 - [Scaling Large-Language-Model-based Multi-Agent Collaboration](https://arxiv.org/abs/2406.07155) (arXiv'24) - Scaling laws and topology analysis for multi-agent collaboration.
 - [SwarmEvolve: Latent Agent Swarms for Evolutionary Discovery and Optimization](https://arxiv.org/abs/2611.08483v1) (arXiv'26) - Swarms of hundreds of latent agents share KV caches instead of text to evolve programs. Reports improvements over three AlphaEvolve constructions with Qwen3 8B. [Benchmarks](https://github.com/Qile-J/SwarmEvolve) (framework code not yet released).
+- [NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning](https://arxiv.org/abs/2605.16757) (STAI-X'26) - Role-free agent nodes exchange text messages along a network topology, and their per-agent LoRA adapters are trained jointly from a shared terminal reward. Studies depth, width, connectivity, and progressive growth as scaling axes. [Code](https://github.com/haoranlustat/NeuroMAS)
 
 ### Multi-Agent Collaboration and Evolution
 
