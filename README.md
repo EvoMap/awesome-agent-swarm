@@ -150,6 +150,7 @@ Agent swarms applied to collaborative software development and engineering workf
 - [**LoopTroop**](https://github.com/looptroop-ai/LoopTroop#readme) - Local coding-agent orchestrator with multi-model consensus planning councils, isolated Git worktrees, bounded retry loops, and human approval gates. by [@looptroop-ai](https://github.com/looptroop-ai) (183 stars)
 - [**Friday**](https://github.com/splashxmoon/friday-code#readme) - Open-source desktop app and CLI that coordinates local coding agents across shared task boards, per-lane Git worktrees, file-collision tracking, inter-agent MCP messaging, and usage-limit handoffs. by [@splashxmoon](https://github.com/splashxmoon) (138 stars)
 - [**YYLO**](https://github.com/yylo-dev/yylo#readme) - Command-line orchestrator for coding agents with dedicated per-task branches and worktrees, receipt-backed repository changes, and independently run external review and test workflows. by [@yylo-dev](https://github.com/yylo-dev) (69 stars)
+- [**nib**](https://github.com/getnib/nib#readme) - Single-file Rust multi-agent kernel with detached nib run -d workers, lock-free atomic inbox messaging, and self-editable .nib/bin/ swarm hooks. by [@getnib](https://github.com/getnib) (0 stars)
 <!-- /AUTOGEN:swarm-coding -->
 
 ## Safety and Governance

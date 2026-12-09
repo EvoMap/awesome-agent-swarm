@@ -847,5 +847,19 @@
       "open-source"
     ],
     "stars": 138
+  },
+  {
+    "name": "nib",
+    "repo": "getnib/nib",
+    "description": "Single-file Rust multi-agent kernel with detached nib run -d workers, lock-free atomic inbox messaging, and self-editable .nib/bin/ swarm hooks.",
+    "category": "swarm-coding",
+    "maintainer": "getnib",
+    "tags": [
+      "rust",
+      "multi-agent",
+      "orchestration",
+      "open-source"
+    ],
+    "stars": 0
   }
 ]
