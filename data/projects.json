@@ -899,5 +899,18 @@
       "multi-agent"
     ],
     "stars": 4920
+  },
+  {
+    "name": "Holosol SuperRPC",
+    "repo": "staccDOTsol/holosol-iaas",
+    "description": "Sovereign 14-chain Solana and EVM JSON-RPC, Streamable HTTP MCP, and A2A v0.3 agent gateway with pay-per-request HTTP 402 (x402) USDC settlement and no signup.",
+    "category": "communication",
+    "maintainer": "staccDOTsol",
+    "tags": [
+      "x402",
+      "mcp",
+      "a2a"
+    ],
+    "stars": 0
   }
 ]

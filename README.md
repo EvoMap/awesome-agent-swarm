@@ -101,6 +101,7 @@ Standards and protocols for inter-agent messaging, discovery, and interoperabili
 - [**Coral Anemoi**](https://github.com/Coral-Protocol/Anemoi#readme) - Semi-centralized multi-agent coordination via Agent-to-Agent Communication MCP server. Enables cross-framework agent collaboration. by [@Coral-Protocol](https://github.com/Coral-Protocol) (368 stars)
 - [**GEP MCP Server**](https://github.com/EvoMap/gep-mcp-server#readme) - MCP Server for Genome Evolution Protocol. Exposes swarm evolution tools to Claude Desktop, Cursor, and any MCP client. by [@EvoMap](https://github.com/EvoMap) (6 stars)
 - [**Project Room**](https://github.com/Uuriko/project-room#readme) - Open-source persistent rooms where people and AI agents coordinate as named members: task claims, shared journal, MCP + A2A discovery. by [@Uuriko](https://github.com/Uuriko) (2 stars)
+- [**Holosol SuperRPC**](https://github.com/staccDOTsol/holosol-iaas#readme) - Sovereign 14-chain Solana and EVM JSON-RPC, Streamable HTTP MCP, and A2A v0.3 agent gateway with pay-per-request HTTP 402 (x402) USDC settlement and no signup. by [@staccDOTsol](https://github.com/staccDOTsol) (0 stars)
 <!-- /AUTOGEN:communication -->
 
 ## Swarm Intelligence
