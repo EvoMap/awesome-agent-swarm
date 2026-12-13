@@ -899,5 +899,18 @@
       "multi-agent"
     ],
     "stars": 4920
+  },
+  {
+    "name": "kwant",
+    "repo": "alexsergivan/kwant",
+    "description": "Self-hosted team of AI bots in one Rust binary with SQLite. Bots hand work to each other with @mentions, run scheduled and webhook routines, and wait for approval before risky steps.",
+    "category": "role-teams",
+    "maintainer": "alexsergivan",
+    "tags": [
+      "role-teams",
+      "handoffs",
+      "self-hosted"
+    ],
+    "stars": 715
   }
 ]
