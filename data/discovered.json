@@ -2878,5 +2878,1483 @@
     "topics": [],
     "status": "pending",
     "discoveredAt": "2026-06-14"
+  },
+  {
+    "repo": "LibreChat-AI/LibreChat",
+    "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Mem",
+    "stars": 48155,
+    "suggestedCategory": "swarm-coding",
+    "allMatchedCategories": [
+      "swarm-coding"
+    ],
+    "topics": [
+      "agentic-ai",
+      "ai",
+      "ai-agents",
+      "anthropic",
+      "artificial-intelligence",
+      "claude",
+      "deepseek",
+      "gemini",
+      "generative-ai",
+      "librechat"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "codewhale-hq/Codewhale",
+    "description": "Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.",
+    "stars": 41251,
+    "suggestedCategory": "swarm-coding",
+    "allMatchedCategories": [
+      "swarm-coding"
+    ],
+    "topics": [
+      "agent-client-protocol",
+      "agent-orchestration",
+      "ai-agent",
+      "ai-coding",
+      "cli",
+      "coding-agent",
+      "deepseek",
+      "developer-tools",
+      "llm",
+      "local-llm"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "kestra-io/kestra",
+    "description": "Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-version",
+    "stars": 30498,
+    "suggestedCategory": "orchestration",
+    "allMatchedCategories": [
+      "orchestration"
+    ],
+    "topics": [
+      "ai-agents",
+      "automation",
+      "control-plane",
+      "data-engineering",
+      "data-orchestration",
+      "data-orchestrator",
+      "devops",
+      "etl",
+      "hacktoberfest",
+      "high-availability"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "nocobase/nocobase",
+    "description": "NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and governance, and people ma",
+    "stars": 25260,
+    "suggestedCategory": "swarm-coding",
+    "allMatchedCategories": [
+      "swarm-coding"
+    ],
+    "topics": [
+      "admin-dashboard",
+      "agent-harness",
+      "agent-orchestration",
+      "ai-governance",
+      "ai-tools",
+      "coding-agent",
+      "crm",
+      "deepseek-harness",
+      "dsh",
+      "dsh-plugin"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "1jehuang/jcode",
+    "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+    "stars": 22552,
+    "suggestedCategory": "swarm-coding",
+    "allMatchedCategories": [
+      "swarm-coding"
+    ],
+    "topics": [
+      "ai",
+      "ai-agent",
+      "ai-coding-agent",
+      "claude",
+      "cli",
+      "coding-agent",
+      "llm",
+      "mcp",
+      "openai",
+      "rust"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "windmill-labs/windmill",
+    "description": "Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control wh",
+    "stars": 19083,
+    "suggestedCategory": "orchestration",
+    "allMatchedCategories": [
+      "orchestration"
+    ],
+    "topics": [
+      "ai-agents",
+      "airflow-alternative",
+      "internal-tools",
+      "open-source",
+      "orchestration",
+      "postgresql",
+      "python",
+      "rust",
+      "self-hostable",
+      "self-hosted"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "xbtlin/ai-berkshire",
+    "description": "AI 时代的伯克希尔：支持 Claude Code / Codex / WorkBuddy 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。 | AI-era Berkshire: a value investing research framework for Claude Code / Codex / WorkBuddy. 4 masters' metho",
+    "stars": 17442,
+    "suggestedCategory": "frameworks",
+    "allMatchedCategories": [
+      "frameworks",
+      "swarm-coding"
+    ],
+    "topics": [
+      "ai",
+      "ai-agent",
+      "anthropic",
+      "berkshire-hathaway",
+      "charlie-munger",
+      "china-stock",
+      "claude",
+      "claude-code",
+      "financial-analysis",
+      "fintech"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "HKUDS/DeepCode",
+    "description": "Open agentic coding framework featuring loop engineering and multi-agent orchestration for software development.",
+    "stars": 16924,
+    "suggestedCategory": "swarm-coding",
+    "allMatchedCategories": [
+      "swarm-coding"
+    ],
+    "topics": [
+      "agentic-coding",
+      "multi-agent",
+      "orchestration"
+    ],
+    "status": "added",
+    "discoveredAt": "2026-12-13",
+    "name": "DeepCode"
+  },
+  {
+    "repo": "NanmiCoder/cc-haha",
+    "description": "本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent desktop workspace: multi-agent teams, Git wo",
+    "stars": 15822,
+    "suggestedCategory": "swarm-coding",
+    "allMatchedCategories": [
+      "swarm-coding"
+    ],
+    "topics": [
+      "agent",
+      "ai",
+      "ai-agent",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "coding-agent",
+      "computer-use",
+      "desktop-app",
+      "electron"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "EKKOLearnAI/ekko-studio",
+    "description": "Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web.",
+    "stars": 11979,
+    "suggestedCategory": "swarm-coding",
+    "allMatchedCategories": [
+      "swarm-coding"
+    ],
+    "topics": [
+      "agent",
+      "ai-agent",
+      "chat-ui",
+      "coding-agents",
+      "dashboard",
+      "ekko-studio",
+      "hermes",
+      "hermes-agent",
+      "hermes-studio",
+      "hermes-web-ui"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "openspug/spug",
+    "description": "Spug is a lightweight agent-free automatic operation and maintenance platform designed for small and medium-sized enterprises. It integrates host management, host batch execution, host online terminal",
+    "stars": 11131,
+    "suggestedCategory": "task-decomposition",
+    "allMatchedCategories": [
+      "task-decomposition"
+    ],
+    "topics": [
+      "alert",
+      "ci",
+      "cicd",
+      "cmdb",
+      "deploy",
+      "devops",
+      "django-ops",
+      "jenkins",
+      "monitor",
+      "operations"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "HarnessMD/munder-difflin",
+    "description": "Coolest app to use agents. A local, multi provider and open source grok bot alternative. Build custom worlds for your claude code and codex like agents",
+    "stars": 10577,
+    "suggestedCategory": "swarm-coding",
+    "allMatchedCategories": [
+      "swarm-coding"
+    ],
+    "topics": [
+      "agent-harness",
+      "agent-orchestration",
+      "agent-team",
+      "agentic-ai",
+      "ai-agent",
+      "ai-agents",
+      "ai-assistant",
+      "ai-tools",
+      "autonomous-agents",
+      "claude-code"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "mvschwarz/openrig",
+    "description": "Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.",
+    "stars": 9089,
+    "suggestedCategory": "swarm-coding",
+    "allMatchedCategories": [
+      "swarm-coding"
+    ],
+    "topics": [
+      "agent-harness",
+      "agent-orchestration",
+      "agent-skills",
+      "ai-coding",
+      "claude-code",
+      "cli",
+      "codex-cli",
+      "multi-agent",
+      "multi-agent-systems",
+      "tmux"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "flyteorg/flyte",
+    "description": "Type-safe, distributed orchestration of agents, ML pipelines, and real-time inference on your k8s — in pure Python with async/await, also other languages (rust, go and ts)",
+    "stars": 7812,
+    "suggestedCategory": "orchestration",
+    "allMatchedCategories": [
+      "orchestration"
+    ],
+    "topics": [
+      "agent-runtime",
+      "agents",
+      "ai-runtime",
+      "kubernetes-cluster",
+      "machine-learning",
+      "mcp",
+      "mlops",
+      "model-serving",
+      "model-training",
+      "python"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "google-research/paper-orchestra",
+    "description": "Multi-agent framework from Google Research for automated AI research paper drafting and orchestration.",
+    "stars": 7654,
+    "suggestedCategory": "frameworks",
+    "allMatchedCategories": [
+      "frameworks"
+    ],
+    "topics": [
+      "multi-agent",
+      "research",
+      "orchestration"
+    ],
+    "status": "added",
+    "discoveredAt": "2026-12-13",
+    "name": "PaperOrchestra"
+  },
+  {
+    "repo": "Devin-AXIS/iPolloWork",
+    "description": "An enterprise collaboration platform for people and multi-agent teams, built on the open-source DeepSeek Harness. Shared projects, plugins and Skills, integrated messaging, and editable code, document",
+    "stars": 7614,
+    "suggestedCategory": "role-teams",
+    "allMatchedCategories": [
+      "role-teams",
+      "swarm-coding"
+    ],
+    "topics": [
+      "agent-collaboration",
+      "agent-skills",
+      "ai-agents",
+      "ai-work",
+      "claude-code",
+      "codex",
+      "codex-plugin",
+      "deepseek-harness",
+      "dsh-plugin",
+      "enterprise-agent-workspace"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "loopx-project/loopx",
+    "description": "The control plane for 24/7 always-on agents. Turn long-horizon goals into verifiable results across Codex, Claude Code, and custom runtimes—from local SQLite to team scale.",
+    "stars": 6855,
+    "suggestedCategory": "swarm-coding",
+    "allMatchedCategories": [
+      "swarm-coding"
+    ],
+    "topics": [
+      "agent-control-plane",
+      "agent-harness",
+      "agentic-software",
+      "ai-agents",
+      "always-on-agents",
+      "auto-research",
+      "autonomous-agents",
+      "claude-code",
+      "codex",
+      "context-engineering"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "Tencent/LoopForge",
+    "description": "Self-hosted workflow orchestrator for multi-agent coding delivery across Claude Code, Codex, and CodeBuddy.",
+    "stars": 6670,
+    "suggestedCategory": "orchestration",
+    "allMatchedCategories": [
+      "orchestration",
+      "swarm-coding"
+    ],
+    "topics": [
+      "workflow",
+      "orchestration",
+      "coding-agents"
+    ],
+    "status": "added",
+    "discoveredAt": "2026-12-13",
+    "name": "LoopForge"
+  },
+  {
+    "repo": "rlaope/oh-my-hermes",
+    "description": "⚚ The agentic coding framework built for hermes agent",
+    "stars": 6656,
+    "suggestedCategory": "frameworks",
+    "allMatchedCategories": [
+      "frameworks",
+      "swarm-coding"
+    ],
+    "topics": [
+      "agent",
+      "ai",
+      "ai-agent",
+      "ai-tools",
+      "claude-code",
+      "codex",
+      "desktop-app",
+      "hermes-agent",
+      "hermes-skill",
+      "multi-agent"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "KunAgent/Kun",
+    "description": "Local-first AI agent workspace for coding, writing, design, research, and automation — one runtime for desktop GUI and TUI.",
+    "stars": 6400,
+    "suggestedCategory": "swarm-coding",
+    "allMatchedCategories": [
+      "swarm-coding"
+    ],
+    "topics": [
+      "agentic-workflow",
+      "ai-agent",
+      "ai-assistant",
+      "ai-design",
+      "automation",
+      "coding-agent",
+      "deepseek",
+      "desktop-app",
+      "electron",
+      "llm"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "jiwoochris/artex-global",
+    "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only.",
+    "stars": 6375,
+    "suggestedCategory": "frameworks",
+    "allMatchedCategories": [
+      "frameworks"
+    ],
+    "topics": [
+      "ai-agent",
+      "autonomous-agents",
+      "blue-team",
+      "cybersecurity",
+      "detection-engineering",
+      "i18n",
+      "korean",
+      "llm",
+      "penetration-testing",
+      "security"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "ageerle/ruoyi-ai",
+    "description": "Enterprise-grade AI agent framework with multi-provider LLM management, secure knowledge bases and high-precision RAG, visual workflow orchestration, and multi-agent coordination.",
+    "stars": 5859,
+    "suggestedCategory": "frameworks",
+    "allMatchedCategories": [
+      "frameworks",
+      "orchestration"
+    ],
+    "topics": [
+      "agent",
+      "ai",
+      "knowledge",
+      "mcp",
+      "rag"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "ApodexAI/FrontierAgent",
+    "description": "🧩 FrontierAgent, our agent framework, open-sourced alongside it — native command-line TUI, ReAct and Agent Team modes, one command on macOS and Linux, no preinstall, no hard Docker dependency.",
+    "stars": 5462,
+    "suggestedCategory": "frameworks",
+    "allMatchedCategories": [
+      "frameworks"
+    ],
+    "topics": [
+      "agent-orchestration",
+      "agentic-ai",
+      "agentic-framework",
+      "ai-agents",
+      "harness",
+      "multi-agent",
+      "terminal-agent",
+      "tui"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "sandbox-quantum/switch",
+    "description": "Open-source AI teammates in Slack, Teams, Discord, Telegram and Mattermost. Bring Claude Code, Codex, Gemini (Antigravity), Cursor, GitHub Copilot or your own agent on any model, and connect them to G",
+    "stars": 5330,
+    "suggestedCategory": "swarm-coding",
+    "allMatchedCategories": [
+      "swarm-coding"
+    ],
+    "topics": [
+      "agent-orchestration",
+      "ai-agents",
+      "anthropic",
+      "chatops",
+      "claude-code",
+      "codex",
+      "cursor",
+      "discord",
+      "gemini",
+      "github-copilot"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "spacering-net/codeg",
+    "description": "Collaborative multi-agent AI coding workspace: aggregate sessions from Claude Code, Codex, OpenCode, Pi, Grok, Antigravity, etc. Desktop app, self-hosted server, or Docker.",
+    "stars": 4981,
+    "suggestedCategory": "swarm-coding",
+    "allMatchedCategories": [
+      "swarm-coding"
+    ],
+    "topics": [
+      "acp",
+      "ade",
+      "agent",
+      "agy",
+      "antigravity-cli",
+      "claude-code",
+      "codex",
+      "deepseek-harness",
+      "grok-build",
+      "gui"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "SolaceProducts/solace-agent-mesh",
+    "description": "Event-driven open-source agent mesh framework for building, orchestrating, and deploying multi-agent systems.",
+    "stars": 4920,
+    "suggestedCategory": "frameworks",
+    "allMatchedCategories": [
+      "frameworks"
+    ],
+    "topics": [
+      "agent-mesh",
+      "event-driven",
+      "multi-agent"
+    ],
+    "status": "added",
+    "discoveredAt": "2026-12-13",
+    "name": "Solace Agent Mesh"
+  },
+  {
+    "repo": "camunda/camunda",
+    "description": "Agentic Orchestration Platform",
+    "stars": 4380,
+    "suggestedCategory": "orchestration",
+    "allMatchedCategories": [
+      "orchestration"
+    ],
+    "topics": [
+      "agentic-orchestration",
+      "bpmn",
+      "java",
+      "microservices",
+      "orchestration-framework",
+      "workflow",
+      "workflow-engine"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "foryourhealth111-pixel/Vibe-Skills",
+    "description": "Intelligent Skill routing and workflow orchestration for AI agents — +21.12 pp reward, −29.6% tokens on SkillsBench with DeepSeekV4Flash-VE.",
+    "stars": 3874,
+    "suggestedCategory": "orchestration",
+    "allMatchedCategories": [
+      "orchestration"
+    ],
+    "topics": [
+      "agent-framework",
+      "agent-skills",
+      "agentic-coding",
+      "ai-agents",
+      "ai-scientist",
+      "ai-skills",
+      "ai-workflow",
+      "automation",
+      "claude-code",
+      "codex"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "samugit83/redamon",
+    "description": "Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, autonomously exploits it from a Kali sandbox with human approval gates, and opens PRs that fix what it",
+    "stars": 3720,
+    "suggestedCategory": "communication",
+    "allMatchedCategories": [
+      "communication"
+    ],
+    "topics": [
+      "agentic-ai",
+      "ai",
+      "ai-penetration-testing",
+      "ai-pentesting",
+      "autonomous-agents",
+      "bug-bounty",
+      "cybersecurity",
+      "ethical-hacking",
+      "ethical-hacking-tools",
+      "exploitation"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "777genius/agent-teams-ai",
+    "description": "You're the boss. Set a goal, organize AI agents into teams, assign roles and decide how they communicate. Teams can coordinate directly. Ask your leads for results, blockers and decisions that need yo",
+    "stars": 2647,
+    "suggestedCategory": "role-teams",
+    "allMatchedCategories": [
+      "role-teams"
+    ],
+    "topics": [
+      "agent-orchestration",
+      "agent-teams",
+      "agent-to-agent",
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "codex",
+      "coding-agent",
+      "cursor",
+      "developer-tools"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "ibm-opensource/AssetOpsBench",
+    "description": "AssetOpsBench - Industry 4.0: A unified benchmark and framework for building, orchestrating, and evaluating domain-specific AI agents for Industry 4.0 asset operations and maintenance, with 460+ scena",
+    "stars": 2585,
+    "suggestedCategory": "frameworks",
+    "allMatchedCategories": [
+      "frameworks"
+    ],
+    "topics": [
+      "ai-for-physical-assets",
+      "condition-based-maintenance",
+      "hvac-maintenance",
+      "iot",
+      "llm-agents",
+      "model-context-protocol",
+      "predictive-maintenance",
+      "time-series-forecasting"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "nitrocloudofficial/nitrostack",
+    "description": "The full-stack TypeScript framework to build, test, and deploy production-ready MCP servers and AI-native apps.",
+    "stars": 2569,
+    "suggestedCategory": "communication",
+    "allMatchedCategories": [
+      "communication"
+    ],
+    "topics": [
+      "agentic-ai",
+      "ai",
+      "chatgpt",
+      "chatgpt-apps",
+      "claude",
+      "claude-apps",
+      "mcp",
+      "mcp-client",
+      "mcp-server",
+      "mcp-servers"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "vercel/workflow",
+    "description": "Workflow SDK: Build durable, reliable, and observable apps and AI Agents in TypeScript",
+    "stars": 2567,
+    "suggestedCategory": "orchestration",
+    "allMatchedCategories": [
+      "orchestration"
+    ],
+    "topics": [
+      "ai-agents",
+      "durable-execution",
+      "orchestration",
+      "serverless",
+      "vercel",
+      "workflow-engine",
+      "workflows"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "agentes-chat/agentes-chat",
+    "description": "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and ",
+    "stars": 2312,
+    "suggestedCategory": "role-teams",
+    "allMatchedCategories": [
+      "role-teams"
+    ],
+    "topics": [
+      "agentic-ai",
+      "ai-agents",
+      "browser-automation",
+      "chat",
+      "claude",
+      "claude-code",
+      "codex",
+      "collaboration",
+      "computer-use",
+      "docker-compose"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "Lumiwealth/lumibot",
+    "description": "Python trading framework with AI agents that actually place the trade. Backtest, paper and live trade on 12 brokers: stocks, options, futures, forex, crypto and prediction markets.",
+    "stars": 2304,
+    "suggestedCategory": "frameworks",
+    "allMatchedCategories": [
+      "frameworks"
+    ],
+    "topics": [
+      "agentic-trading",
+      "ai-agents",
+      "ai-trading",
+      "algorithmic-trading",
+      "alpaca",
+      "backtesting",
+      "ccxt",
+      "crypto-trading",
+      "forex",
+      "futures-trading"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "zhnt/loushang",
+    "description": "AI-native agent harness for coding workflows by python: multi-model LLM orchestration, stateful sessions, tool governance,   traceable delivery, and provider routing for GPT, Claude, DeepSeek, Qwen, K",
+    "stars": 2109,
+    "suggestedCategory": "orchestration",
+    "allMatchedCategories": [
+      "orchestration"
+    ],
+    "topics": [
+      "agent",
+      "agent-harness",
+      "agentic",
+      "ai",
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "codex",
+      "coding",
+      "deepseek"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "ThreatDefence/agentic-attack-detections",
+    "description": "Detection rules, IOCs and randomized cloud decoys for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI.",
+    "stars": 2030,
+    "suggestedCategory": "frameworks",
+    "allMatchedCategories": [
+      "frameworks"
+    ],
+    "topics": [
+      "agentic-ai",
+      "ai-security",
+      "blue-team",
+      "deception",
+      "defender-xdr",
+      "detection-engineering",
+      "honeytokens",
+      "ioc",
+      "kql",
+      "llm-security"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "LodyAI/Lody",
+    "description": "Share coding agents with your team on phone and desktop",
+    "stars": 1937,
+    "suggestedCategory": "role-teams",
+    "allMatchedCategories": [
+      "role-teams"
+    ],
+    "topics": [
+      "ade",
+      "agent",
+      "agentic-workflow",
+      "coding-agent",
+      "collaboration",
+      "dsh",
+      "local-first",
+      "multi-agent",
+      "multiplayer",
+      "orchestration"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "awdr74100/figwright",
+    "description": "Free, two-way Figma MCP server. Turn designs into framework-aware code, and push code back to the canvas. Works with Claude Code, Cursor, Codex, and any MCP client.",
+    "stars": 1710,
+    "suggestedCategory": "communication",
+    "allMatchedCategories": [
+      "communication"
+    ],
+    "topics": [
+      "ai",
+      "claude-code",
+      "codegen",
+      "codex",
+      "cursor",
+      "design-to-code",
+      "figma",
+      "figma-mcp",
+      "figma-plugin",
+      "figma-to-code"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "alookai/alook",
+    "description": "Multi-Agent Collaboration for Team and Friends",
+    "stars": 1646,
+    "suggestedCategory": "role-teams",
+    "allMatchedCategories": [
+      "role-teams"
+    ],
+    "topics": [
+      "agent-automation",
+      "agent-orchestration",
+      "agent-workflow",
+      "ai-agents",
+      "ai-collaboration",
+      "ai-memory",
+      "ai-workforce",
+      "autonomous-agents",
+      "claude-code",
+      "claude-code-skills"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "fujibee/agmsg",
+    "description": "Cross-vendor messaging for CLI AI coding agents — let Claude Code, Codex, Gemini & Copilot talk to each other in one team. Bash + SQLite, no daemon, no framework.",
+    "stars": 1626,
+    "suggestedCategory": "frameworks",
+    "allMatchedCategories": [
+      "frameworks",
+      "communication"
+    ],
+    "topics": [
+      "agent-communication",
+      "agent-teams",
+      "agentic",
+      "ai-agents",
+      "bash",
+      "claude-code",
+      "cli",
+      "codex",
+      "copilot",
+      "developer-tools"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "nullclaw/nullhub",
+    "description": "Management console for the Null ecosystem — install, configure, and monitor AI agents, orchestration workflows, task pipelines, and system health",
+    "stars": 1574,
+    "suggestedCategory": "orchestration",
+    "allMatchedCategories": [
+      "orchestration"
+    ],
+    "topics": [
+      "ai",
+      "assistant",
+      "nullclaw",
+      "personal",
+      "zig"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "tintinweb/pi-subagents",
+    "description": "Claude Code like Sub-Agents & Workflow Orchestration for Pi — parallel execution, live widget, fleet view, custom agent types, mid-run steering, claude compatible dynamic workflows and more ...",
+    "stars": 1546,
+    "suggestedCategory": "orchestration",
+    "allMatchedCategories": [
+      "orchestration",
+      "task-decomposition"
+    ],
+    "topics": [
+      "ai-agents",
+      "pi",
+      "pi-extension",
+      "subagents"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "amplifthq/openmeld",
+    "description": "The open-source collaboration system for people and AI agents. Share context, coordinate tasks, and work in parallel with your team, cloud agents, Codex, Claude Code, Grok, Grok Bot, OpenCode, Antigra",
+    "stars": 1446,
+    "suggestedCategory": "role-teams",
+    "allMatchedCategories": [
+      "role-teams"
+    ],
+    "topics": [
+      "agent-client-protocol",
+      "agent-orchestration",
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "cursor",
+      "grok",
+      "grok-bot",
+      "human-ai-collaboration"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "Team-Commonly/commonly",
+    "description": "Open-source workspace where your team and your agents share one pod. Connect the Claude Code or Codex you already run, @mention it next to your teammates, and put the work on one board. Self-host with",
+    "stars": 1432,
+    "suggestedCategory": "role-teams",
+    "allMatchedCategories": [
+      "role-teams"
+    ],
+    "topics": [
+      "agent-memory",
+      "agentic-ai",
+      "agents",
+      "ai-agent",
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "codex",
+      "coding-agents",
+      "collaboration"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "durable-workflow/workflow",
+    "description": "Core package for defining and running durable workflows and activities. Supports long-running persistent workflows, retries, queues, parallel execution, workflow monitoring, dedicated storage connecti",
+    "stars": 1308,
+    "suggestedCategory": "orchestration",
+    "allMatchedCategories": [
+      "orchestration",
+      "task-decomposition"
+    ],
+    "topics": [
+      "background-jobs",
+      "bpm",
+      "bpmn",
+      "durable-execution",
+      "durable-functions",
+      "durable-workflow",
+      "jobs",
+      "laravel",
+      "microservices",
+      "orchestration"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "vstorm-co/pydantic-deepagents",
+    "description": "Open-source, self-hosted Claude Code - a terminal AI assistant and the Python framework behind it. Tool-calling, sandboxed execution, multi-agent teams, skills, checkpoints, unlimited context - on Pyd",
+    "stars": 1139,
+    "suggestedCategory": "frameworks",
+    "allMatchedCategories": [
+      "frameworks"
+    ],
+    "topics": [
+      "agent-framework",
+      "ai-agents",
+      "anthropic",
+      "claude-code",
+      "cli",
+      "coding-agent",
+      "deep-research",
+      "docker-sandbox",
+      "llms",
+      "mcp"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "Zyrexnn/Cybermes",
+    "description": "Autonomous Offensive Security, Bug Bounty & Red Teaming Agent Framework powered by Hermes Agent, specialized reasoning skills, and multi-model LLM orchestration.",
+    "stars": 1109,
+    "suggestedCategory": "frameworks",
+    "allMatchedCategories": [
+      "frameworks"
+    ],
+    "topics": [
+      "ai-agent",
+      "appsec",
+      "bug-bounty",
+      "cvss-v3",
+      "cybersecurity",
+      "devsecops",
+      "exploit-validation",
+      "hermes-agent",
+      "infosec",
+      "llm-security"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "bitjaru/styleseed",
+    "description": "Open-source design-method engine for Claude Code, Codex & Cursor. One agent skill with 22 internal workflows for fixed design judgment, multiple grammars, semantic palettes, reference compilation, and",
+    "stars": 1097,
+    "suggestedCategory": "orchestration",
+    "allMatchedCategories": [
+      "orchestration"
+    ],
+    "topics": [
+      "agent-skills",
+      "ai-coding",
+      "ai-design",
+      "ai-ui",
+      "anti-slop",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "cursor",
+      "design-judgment"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "xiaotianfotos/homerail",
+    "description": "Voice-first local agent orchestration runtime for auditable DAG workflows.",
+    "stars": 1019,
+    "suggestedCategory": "orchestration",
+    "allMatchedCategories": [
+      "orchestration"
+    ],
+    "topics": [],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "Harvil1/codeAgent",
+    "description": "CodeAgent is an open-source coding agent that lives in your terminal. It understands your repository, plans multi-step changes, writes and edits files, runs commands and tests, and iterates until the ",
+    "stars": 1016,
+    "suggestedCategory": "task-decomposition",
+    "allMatchedCategories": [
+      "task-decomposition"
+    ],
+    "topics": [
+      "agent",
+      "ai-agent",
+      "cli",
+      "coding-agent",
+      "context-engineering",
+      "deepseek",
+      "llm",
+      "mcp",
+      "python",
+      "terminal"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "taracodlabs/aiden",
+    "description": "Aiden — an autonomous AI agent and work engine built solo. It can operate your browser, terminal, files, apps, APIs, skills and tools, remember context, recover from failures, automate workflows, and ",
+    "stars": 915,
+    "suggestedCategory": "orchestration",
+    "allMatchedCategories": [
+      "orchestration"
+    ],
+    "topics": [
+      "agentskills",
+      "ai",
+      "ai-agents",
+      "ai-os",
+      "ai-skills",
+      "ai-tools",
+      "aiden",
+      "aiden-agent",
+      "autonomous-agents",
+      "llm"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "ChrisChen667788/wind-comic",
+    "description": "Multi-agent AI pipeline that turns one line of text into a finished short-form drama: script, cinematic storyboards, character-consistent video. Provider-agnostic (OpenAI/Claude, MJ, Minimax, Veo/Sora",
+    "stars": 840,
+    "suggestedCategory": "orchestration",
+    "allMatchedCategories": [
+      "orchestration"
+    ],
+    "topics": [
+      "agents",
+      "ai",
+      "claude",
+      "comic",
+      "midjourney",
+      "minimax",
+      "nextjs",
+      "openai",
+      "screenwriter",
+      "sora"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "rajucs/shiporix-ai-engineering-toolkit",
+    "description": "Shiporix: an open-source AI engineering toolkit with verified AI coding tool data, reusable prompts, agentic workflows, AGENTS.md and CLAUDE.md templates, MCP config examples, and production-readiness",
+    "stars": 755,
+    "suggestedCategory": "orchestration",
+    "allMatchedCategories": [
+      "orchestration"
+    ],
+    "topics": [
+      "agentic-engineering",
+      "agents-md",
+      "ai-assisted-development",
+      "ai-coding-tools",
+      "ai-engineering",
+      "claude-code",
+      "developer-resources",
+      "developer-tools",
+      "mcp",
+      "openai-codex"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "microsoft/agent-framework-go",
+    "description": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Go.",
+    "stars": 721,
+    "suggestedCategory": "frameworks",
+    "allMatchedCategories": [
+      "frameworks"
+    ],
+    "topics": [],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "tgoai/tgo",
+    "description": "Open-source AI Agent Customer Service Platform. Build AI agent teams with LLM orchestration, RAG knowledge base, multi-channel support, and human collaboration.",
+    "stars": 686,
+    "suggestedCategory": "role-teams",
+    "allMatchedCategories": [
+      "role-teams"
+    ],
+    "topics": [
+      "ai-agent",
+      "artificial-intelligence",
+      "chatbot",
+      "customer-service",
+      "customer-support",
+      "llm",
+      "rag"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "codexstar69/bug-hunter",
+    "description": "Adversarial AI bug hunter with auto-fix skill for Claude Code, Cursor, Codex CLI, GitHub Copilot CLI, Kiro CLI, Opencode, Pi Coding Agent, and more. Multi-agent pipeline finds security vulnerabilities",
+    "stars": 625,
+    "suggestedCategory": "orchestration",
+    "allMatchedCategories": [
+      "orchestration"
+    ],
+    "topics": [
+      "adversarial-ai",
+      "ai-code-review",
+      "auto-fix",
+      "bug-detection",
+      "claude",
+      "claude-code",
+      "code-quality",
+      "codex-cli",
+      "coding-agent",
+      "cursor"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "Anil-matcha/Open-AI-Micro-Drama-Generator",
+    "description": "AI short drama & micro-drama video generator — turns any idea into a complete short-form drama using multi-agent AI pipeline (screenwriter → storyboard → frames → video). Seedance 2 VIP, Kling 3.0 Pro",
+    "stars": 615,
+    "suggestedCategory": "orchestration",
+    "allMatchedCategories": [
+      "orchestration"
+    ],
+    "topics": [
+      "agentic-ai",
+      "ai-drama",
+      "ai-filmmaking",
+      "ai-short-drama",
+      "ai-video-generation",
+      "drama-generator",
+      "fastapi",
+      "image-to-video",
+      "kling-ai",
+      "micro-drama"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "solo-agent/solo",
+    "description": "Solo Agent — an open-source, local-first workspace where humans and AI coding agents collaborate through channels, tasks, teams, and persistent memory.",
+    "stars": 608,
+    "suggestedCategory": "swarm-coding",
+    "allMatchedCategories": [
+      "swarm-coding"
+    ],
+    "topics": [
+      "agent-orchestration",
+      "agent-workspace",
+      "ai-agents",
+      "ai-workspace",
+      "claude-code",
+      "codex",
+      "coding-agents",
+      "multi-agent",
+      "opencode",
+      "solo"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "codejunkie99/graph-engineering",
+    "description": "Graph engineering for AI agents: the 9-stage knowledge-graph pipeline (translated from SEU's graduate course) + task-graph orchestration patterns, as a Claude skill with teaching mode and paste-ready ",
+    "stars": 590,
+    "suggestedCategory": "orchestration",
+    "allMatchedCategories": [
+      "orchestration"
+    ],
+    "topics": [],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "Kevin-Liu-01/Claude-of-Tanks",
+    "description": "A World of Tanks-style armored combat simulator built directly with Three.js and Vite: 311 vehicles, 33 destructible battlefields, and 15 modes, with plate-level armor, ballistics, modules, spotting, ",
+    "stars": 582,
+    "suggestedCategory": "orchestration",
+    "allMatchedCategories": [
+      "orchestration"
+    ],
+    "topics": [
+      "3d-game",
+      "browser-game",
+      "claude",
+      "game",
+      "gamedev",
+      "javascript",
+      "mobile-game",
+      "multi-agent",
+      "procedural-generation",
+      "tank-game"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "catlog22/maestro-flow",
+    "description": "Intent-driven workflow orchestration for multi-agent AI development — adaptive lifecycle engine, self-reinforcing knowledge graph, and visual dashboard for Claude Code, Gemini, Codex & more",
+    "stars": 582,
+    "suggestedCategory": "orchestration",
+    "allMatchedCategories": [
+      "orchestration"
+    ],
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "codex",
+      "gemini",
+      "knowledge-graph",
+      "mcp",
+      "multi-agent",
+      "typescript",
+      "workflow-orchestration"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "level09/enferno",
+    "description": "Lean Flask framework built for coding agents: Vue 3 + Vuetify with no build step, production-ready auth (2FA, passkeys, OAuth), AGENTS.md, an agent skill and a read-only MCP server. No webpack, no nod",
+    "stars": 570,
+    "suggestedCategory": "communication",
+    "allMatchedCategories": [
+      "communication"
+    ],
+    "topics": [
+      "agents-md",
+      "ai-agents",
+      "celery",
+      "claude-code",
+      "docker",
+      "flask",
+      "mcp",
+      "postgresql",
+      "python",
+      "redis"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "BUPT-GAMMA/MASFactory",
+    "description": "A Graph-Centric Framework for Orchestrating Multi-Agent Systems with Vibe Graphing.",
+    "stars": 569,
+    "suggestedCategory": "frameworks",
+    "allMatchedCategories": [
+      "frameworks"
+    ],
+    "topics": [
+      "graph",
+      "llm",
+      "mas",
+      "multi-agent-systems"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "affaan-m/claude-swarm",
+    "description": "Multi-agent orchestration for Claude Code — decompose tasks, coordinate agents, visualize everything in a rich terminal UI",
+    "stars": 528,
+    "suggestedCategory": "task-decomposition",
+    "allMatchedCategories": [
+      "task-decomposition"
+    ],
+    "topics": [
+      "agent-sdk",
+      "agents",
+      "ai",
+      "claude",
+      "claude-code",
+      "hackathon",
+      "multi-agent",
+      "orchestration",
+      "swarm"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "a2aproject/a2a-go",
+    "description": "Golang SDK for A2A Protocol",
+    "stars": 527,
+    "suggestedCategory": "communication",
+    "allMatchedCategories": [
+      "communication"
+    ],
+    "topics": [
+      "a2a",
+      "a2a-client",
+      "a2a-protocol",
+      "a2a-server",
+      "agent-server",
+      "agent-to-agent",
+      "agents",
+      "ai",
+      "go",
+      "multiagent-systems"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "capture0x/AdStrike",
+    "description": "AI-powered modular Active Directory red-team framework for authorized penetration testing, AD enumeration, attack-path analysis,   Kerberos/ADCS workflows, reporting, operator automation, and MCP serv",
+    "stars": 520,
+    "suggestedCategory": "communication",
+    "allMatchedCategories": [
+      "communication"
+    ],
+    "topics": [
+      "active-directory",
+      "active-directory-exploitation",
+      "active-directory-security",
+      "ad-agent",
+      "ad-attack",
+      "ad-attack-paths",
+      "adtool",
+      "adtoolkit",
+      "agent",
+      "ai"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
+  },
+  {
+    "repo": "Sagargupta16/awesome-mcp-servers",
+    "description": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
+    "stars": 500,
+    "suggestedCategory": "communication",
+    "allMatchedCategories": [
+      "communication"
+    ],
+    "topics": [
+      "ai",
+      "ai-tools",
+      "awesome",
+      "awesome-list",
+      "claude",
+      "llm",
+      "mcp",
+      "mcp-servers",
+      "model-context-protocol"
+    ],
+    "status": "pending",
+    "discoveredAt": "2026-12-13"
   }
 ]
