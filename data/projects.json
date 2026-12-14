@@ -899,5 +899,18 @@
       "multi-agent"
     ],
     "stars": 4920
+  },
+  {
+    "name": "Aixle Flow",
+    "repo": "AixleHQ/flow",
+    "description": "Self-hosted Kanban board where moving a card into a column starts a Temporal workflow of coding-agent steps (Claude Code, Codex, Gemini CLI, Cursor CLI and others), each in its own container, with parallel steps, retries, human approval gates and CI gates.",
+    "category": "swarm-coding",
+    "maintainer": "AixleHQ",
+    "tags": [
+      "agent-orchestration",
+      "durable-execution",
+      "kanban"
+    ],
+    "stars": 50
   }
 ]
