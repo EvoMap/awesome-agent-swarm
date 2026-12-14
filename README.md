@@ -125,6 +125,7 @@ Frameworks that organize agents into specialized roles for collaborative task ex
 - [**CrewAI**](https://github.com/crewAIInc/crewAI#readme) - Framework for orchestrating role-playing, autonomous AI agents. Define crews with specialized roles, goals, and backstories for collaborative tasks. by [@crewAIInc](https://github.com/crewAIInc) (61,815 stars)
 - [**ChatDev**](https://github.com/OpenBMB/ChatDev#readme) - Virtual software company via LLM-powered multi-agent conversation chains. Agents play CEO, CTO, programmer, and tester roles. by [@OpenBMB](https://github.com/OpenBMB) (34,962 stars)
 - [**HiClaw**](https://github.com/agentscope-ai/AgentTeams#readme) - Collaborative Multi-Agent OS with Manager-Workers architecture. Human-in-the-loop task coordination with enterprise-grade security. by [@agentscope-ai](https://github.com/agentscope-ai) (6,318 stars)
+- [**kwant**](https://github.com/alexsergivan/kwant#readme) - Self-hosted team of AI bots in one Rust binary with SQLite. Bots hand work to each other with @mentions, run scheduled and webhook routines, and wait for approval before risky steps. by [@alexsergivan](https://github.com/alexsergivan) (716 stars)
 - [**Crewly**](https://github.com/stevehuang0115/crewly#readme) - Open-source platform that runs teams of Claude Code, Codex and Gemini CLI agents with defined roles, task delegation, shared memory and a live web dashboard. by [@stevehuang0115](https://github.com/stevehuang0115) (95 stars)
 <!-- /AUTOGEN:role-teams -->
 
@@ -154,6 +155,7 @@ Agent swarms applied to collaborative software development and engineering workf
 - [**LoopTroop**](https://github.com/looptroop-ai/LoopTroop#readme) - Local coding-agent orchestrator with multi-model consensus planning councils, isolated Git worktrees, bounded retry loops, and human approval gates. by [@looptroop-ai](https://github.com/looptroop-ai) (187 stars)
 - [**Friday**](https://github.com/splashxmoon/friday-code#readme) - Open-source desktop app and CLI that coordinates local coding agents across shared task boards, per-lane Git worktrees, file-collision tracking, inter-agent MCP messaging, and usage-limit handoffs. by [@splashxmoon](https://github.com/splashxmoon) (163 stars)
 - [**YYLO**](https://github.com/yylo-dev/yylo#readme) - Command-line orchestrator for coding agents with dedicated per-task branches and worktrees, receipt-backed repository changes, and independently run external review and test workflows. by [@yylo-dev](https://github.com/yylo-dev) (69 stars)
+- [**Aixle Flow**](https://github.com/AixleHQ/flow#readme) - Self-hosted Kanban board where moving a card into a column starts a Temporal workflow of coding-agent steps (Claude Code, Codex, Gemini CLI, Cursor CLI and others), each in its own container, with parallel steps, retries, human approval gates and CI gates. by [@AixleHQ](https://github.com/AixleHQ) (50 stars)
 - [**nib**](https://github.com/getnib/nib#readme) - Single-file Rust multi-agent kernel with detached nib run -d workers, lock-free atomic inbox messaging, and self-editable .nib/bin/ swarm hooks. by [@getnib](https://github.com/getnib) (1 stars)
 <!-- /AUTOGEN:swarm-coding -->
 
@@ -192,6 +194,7 @@ Guardrails, policy engines, and governance frameworks for multi-agent systems.
 - [GPTSwarm: Language Agents as Optimizable Graphs](https://arxiv.org/abs/2402.16823) (ICML'24) - Graph-based optimization of agent collaboration topologies.
 - [Scaling Large-Language-Model-based Multi-Agent Collaboration](https://arxiv.org/abs/2406.07155) (arXiv'24) - Scaling laws and topology analysis for multi-agent collaboration.
 - [SwarmEvolve: Latent Agent Swarms for Evolutionary Discovery and Optimization](https://arxiv.org/abs/2611.08483v1) (arXiv'26) - Swarms of hundreds of latent agents share KV caches instead of text to evolve programs. Reports improvements over three AlphaEvolve constructions with Qwen3 8B. [Benchmarks](https://github.com/Qile-J/SwarmEvolve) (framework code not yet released).
+- [NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning](https://arxiv.org/abs/2605.16757) (STAI-X'26) - Role-free agent nodes exchange text messages along a network topology, and their per-agent LoRA adapters are trained jointly from a shared terminal reward. Studies depth, width, connectivity, and progressive growth as scaling axes. [Code](https://github.com/haoranlustat/NeuroMAS)
 
 ### Multi-Agent Collaboration and Evolution
 
