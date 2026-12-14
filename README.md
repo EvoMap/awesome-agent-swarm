@@ -156,6 +156,7 @@ Agent swarms applied to collaborative software development and engineering workf
 - [**Friday**](https://github.com/splashxmoon/friday-code#readme) - Open-source desktop app and CLI that coordinates local coding agents across shared task boards, per-lane Git worktrees, file-collision tracking, inter-agent MCP messaging, and usage-limit handoffs. by [@splashxmoon](https://github.com/splashxmoon) (163 stars)
 - [**YYLO**](https://github.com/yylo-dev/yylo#readme) - Command-line orchestrator for coding agents with dedicated per-task branches and worktrees, receipt-backed repository changes, and independently run external review and test workflows. by [@yylo-dev](https://github.com/yylo-dev) (69 stars)
 - [**Aixle Flow**](https://github.com/AixleHQ/flow#readme) - Self-hosted Kanban board where moving a card into a column starts a Temporal workflow of coding-agent steps (Claude Code, Codex, Gemini CLI, Cursor CLI and others), each in its own container, with parallel steps, retries, human approval gates and CI gates. by [@AixleHQ](https://github.com/AixleHQ) (50 stars)
+- [**nib**](https://github.com/getnib/nib#readme) - Single-file Rust multi-agent kernel with detached nib run -d workers, lock-free atomic inbox messaging, and self-editable .nib/bin/ swarm hooks. by [@getnib](https://github.com/getnib) (1 stars)
 <!-- /AUTOGEN:swarm-coding -->
 
 ## Safety and Governance
