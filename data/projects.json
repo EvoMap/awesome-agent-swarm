@@ -938,5 +938,31 @@
       "orchestration"
     ],
     "stars": 1
+  },
+  {
+    "name": "ProPR",
+    "repo": "integry/propr",
+    "description": "Self-hosted GitHub orchestration for parallel coding agents with an isolated Docker container and Git worktree per task and an automated review-and-fix loop.",
+    "category": "swarm-coding",
+    "maintainer": "integry",
+    "tags": [
+      "coding-agents",
+      "orchestration",
+      "open-source"
+    ],
+    "stars": 55
+  },
+  {
+    "name": "Agent Barn",
+    "repo": "aai-labs/agent-barn",
+    "description": "Open-source Kubernetes control plane for running and auditing AI agents across Slack, Teams, Discord, GitHub, and Jira with recorded conversations, tool calls, and costs.",
+    "category": "orchestration",
+    "maintainer": "aai-labs",
+    "tags": [
+      "orchestration",
+      "kubernetes",
+      "open-source"
+    ],
+    "stars": 120
   }
 ]
