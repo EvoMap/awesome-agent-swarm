@@ -10,7 +10,7 @@
       "orchestration",
       "production-ready"
     ],
-    "stars": 162955
+    "stars": 163137
   },
   {
     "name": "MetaGPT",
@@ -23,7 +23,7 @@
       "role-playing",
       "sops"
     ],
-    "stars": 71633,
+    "stars": 71768,
     "paper": "https://arxiv.org/abs/2308.00352"
   },
   {
@@ -37,7 +37,7 @@
       "multi-agent",
       "bytedance"
     ],
-    "stars": 86406
+    "stars": 86514
   },
   {
     "name": "CrewAI",
@@ -50,7 +50,7 @@
       "collaborative",
       "crews"
     ],
-    "stars": 61815
+    "stars": 61930
   },
   {
     "name": "ChatDev",
@@ -63,7 +63,7 @@
       "conversation-chains",
       "virtual-team"
     ],
-    "stars": 34962,
+    "stars": 34974,
     "paper": "https://arxiv.org/abs/2307.07924"
   },
   {
@@ -77,7 +77,7 @@
       "stateful",
       "durable-execution"
     ],
-    "stars": 46260
+    "stars": 46376
   },
   {
     "name": "AgentScope",
@@ -90,7 +90,7 @@
       "a2a",
       "trustworthy"
     ],
-    "stars": 37497
+    "stars": 37604
   },
   {
     "name": "Mastra",
@@ -103,7 +103,7 @@
       "modern",
       "gatsby-team"
     ],
-    "stars": 30166
+    "stars": 30219
   },
   {
     "name": "Swarm (OpenAI)",
@@ -116,7 +116,7 @@
       "educational",
       "handoffs"
     ],
-    "stars": 22296
+    "stars": 22321
   },
   {
     "name": "OpenAI Agents Python",
@@ -129,7 +129,7 @@
       "handoffs",
       "tracing"
     ],
-    "stars": 31190
+    "stars": 31285
   },
   {
     "name": "OWL",
@@ -142,7 +142,7 @@
       "task-automation",
       "workforce"
     ],
-    "stars": 20202
+    "stars": 20201
   },
   {
     "name": "Google ADK",
@@ -155,7 +155,7 @@
       "python",
       "deployment"
     ],
-    "stars": 22641
+    "stars": 22680
   },
   {
     "name": "CAMEL",
@@ -168,7 +168,7 @@
       "role-playing",
       "research"
     ],
-    "stars": 18111,
+    "stars": 18125,
     "paper": "https://arxiv.org/abs/2303.17760"
   },
   {
@@ -182,7 +182,7 @@
       "spring",
       "enterprise"
     ],
-    "stars": 11245
+    "stars": 11259
   },
   {
     "name": "Agent Squad",
@@ -195,7 +195,7 @@
       "routing",
       "conversations"
     ],
-    "stars": 7812
+    "stars": 7811
   },
   {
     "name": "MindSearch",
@@ -208,7 +208,7 @@
       "decomposition",
       "aggregation"
     ],
-    "stars": 6946
+    "stars": 6942
   },
   {
     "name": "PraisonAI",
@@ -221,7 +221,7 @@
       "yaml-config",
       "tools"
     ],
-    "stars": 10142
+    "stars": 10505
   },
   {
     "name": "Swarms",
@@ -234,7 +234,7 @@
       "topologies",
       "production-ready"
     ],
-    "stars": 7443
+    "stars": 7454
   },
   {
     "name": "NeMo Guardrails",
@@ -247,7 +247,7 @@
       "nvidia",
       "policy-engine"
     ],
-    "stars": 7682
+    "stars": 7703
   },
   {
     "name": "Open Multi-Agent",
@@ -260,7 +260,7 @@
       "dag",
       "parallel"
     ],
-    "stars": 7109
+    "stars": 7110
   },
   {
     "name": "ClawTeam",
@@ -273,7 +273,7 @@
       "swarm-intelligence",
       "git-worktree"
     ],
-    "stars": 5561
+    "stars": 5565
   },
   {
     "name": "Agency Swarm",
@@ -286,7 +286,7 @@
       "agent-teams",
       "openai-sdk"
     ],
-    "stars": 4654
+    "stars": 4655
   },
   {
     "name": "HiClaw",
@@ -299,7 +299,7 @@
       "human-in-the-loop",
       "enterprise"
     ],
-    "stars": 6318
+    "stars": 6333
   },
   {
     "name": "Evolver",
@@ -312,7 +312,7 @@
       "evolution",
       "gep"
     ],
-    "stars": 8766
+    "stars": 8721
   },
   {
     "name": "AFlow",
@@ -339,7 +339,7 @@
       "continuous-space",
       "research"
     ],
-    "stars": 1219,
+    "stars": 1226,
     "paper": "https://arxiv.org/abs/2511.20639"
   },
   {
@@ -379,7 +379,7 @@
       "finance",
       "llm"
     ],
-    "stars": 126212
+    "stars": 126445
   },
   {
     "name": "FastGPT",
@@ -392,7 +392,7 @@
       "claude",
       "deepseek"
     ],
-    "stars": 30196
+    "stars": 30210
   },
   {
     "name": "haystack",
@@ -405,7 +405,7 @@
       "agents",
       "ai"
     ],
-    "stars": 27215
+    "stars": 27249
   },
   {
     "name": "A2A",
@@ -418,7 +418,7 @@
       "a2a-mcp",
       "a2a-protocol"
     ],
-    "stars": 26947
+    "stars": 26979
   },
   {
     "name": "deepagents",
@@ -431,7 +431,7 @@
       "deepagents",
       "langchain"
     ],
-    "stars": 31975
+    "stars": 32025
   },
   {
     "name": "eliza",
@@ -444,7 +444,7 @@
       "agentic",
       "ai"
     ],
-    "stars": 19983
+    "stars": 19989
   },
   {
     "name": "trigger.dev",
@@ -457,7 +457,7 @@
       "ai-agent-framework",
       "ai-agents"
     ],
-    "stars": 16949
+    "stars": 16958
   },
   {
     "name": "mcp-use",
@@ -470,7 +470,7 @@
       "ai",
       "apps-sdk"
     ],
-    "stars": 11069
+    "stars": 11078
   },
   {
     "name": "astron-agent",
@@ -483,7 +483,7 @@
       "agentic-workflow",
       "ai"
     ],
-    "stars": 8952
+    "stars": 8954
   },
   {
     "name": "agent-orchestrator",
@@ -496,7 +496,7 @@
       "agent-swarm",
       "claude-code"
     ],
-    "stars": 15804
+    "stars": 15894
   },
   {
     "name": "ROMA",
@@ -509,7 +509,7 @@
       "orchestration",
       "composable"
     ],
-    "stars": 5199
+    "stars": 5198
   },
   {
     "name": "LazyLLM",
@@ -522,7 +522,7 @@
       "ai-agent",
       "data"
     ],
-    "stars": 3896
+    "stars": 3895
   },
   {
     "name": "DeepResearchAgent",
@@ -547,7 +547,7 @@
       "mcp",
       "sse"
     ],
-    "stars": 3293
+    "stars": 3294
   },
   {
     "name": "BotSharp",
@@ -560,7 +560,7 @@
       "chatbot",
       "multi-agent"
     ],
-    "stars": 3122
+    "stars": 3124
   },
   {
     "name": "openai-agents-js",
@@ -573,7 +573,7 @@
       "openai",
       "openai-api"
     ],
-    "stars": 4093
+    "stars": 4109
   },
   {
     "name": "AgentNetworkProtocol",
@@ -586,7 +586,7 @@
       "communication",
       "protocol"
     ],
-    "stars": 1500
+    "stars": 1501
   },
   {
     "name": "Conductor",
@@ -599,7 +599,7 @@
       "durable-execution",
       "grpc"
     ],
-    "stars": 32582
+    "stars": 32588
   },
   {
     "name": "Hatchet",
@@ -612,7 +612,7 @@
       "dag",
       "distributed"
     ],
-    "stars": 8448
+    "stars": 8467
   },
   {
     "name": "stagewise",
@@ -625,7 +625,7 @@
       "agent-orchestration",
       "ide"
     ],
-    "stars": 6837
+    "stars": 6838
   },
   {
     "name": "trpc-agent-go",
@@ -638,7 +638,7 @@
       "a2a-protocol",
       "ag-ui"
     ],
-    "stars": 1964
+    "stars": 1970
   },
   {
     "name": "arcade-mcp",
@@ -651,7 +651,7 @@
       "arcade",
       "arcade-ai"
     ],
-    "stars": 1118
+    "stars": 1120
   },
   {
     "name": "SWE-ReX",
@@ -664,7 +664,7 @@
       "agents",
       "ai"
     ],
-    "stars": 676
+    "stars": 678
   },
   {
     "name": "A2A x402",
@@ -690,7 +690,7 @@
       "orchestration",
       "open-source"
     ],
-    "stars": 804
+    "stars": 805
   },
   {
     "name": "Ordewell",
@@ -703,7 +703,7 @@
       "orchestration",
       "open-source"
     ],
-    "stars": 225
+    "stars": 228
   },
   {
     "name": "LightAgent",
@@ -716,7 +716,7 @@
       "orchestration",
       "lightweight"
     ],
-    "stars": 1257
+    "stars": 1259
   },
   {
     "name": "LoopTroop",
@@ -742,7 +742,7 @@
       "orchestration",
       "mcp"
     ],
-    "stars": 1208
+    "stars": 1221
   },
   {
     "name": "Cotal",
@@ -755,7 +755,7 @@
       "mcp",
       "nats"
     ],
-    "stars": 426
+    "stars": 433
   },
   {
     "name": "Crewly",
@@ -768,7 +768,7 @@
       "orchestration",
       "open-source"
     ],
-    "stars": 95
+    "stars": 96
   },
   {
     "name": "Project Room",
@@ -807,7 +807,7 @@
       "orchestration",
       "local-first"
     ],
-    "stars": 7432
+    "stars": 6626
   },
   {
     "name": "Sno Station",
@@ -820,7 +820,7 @@
       "orchestration",
       "open-source"
     ],
-    "stars": 1032
+    "stars": 1033
   },
   {
     "name": "Concord",
@@ -833,7 +833,7 @@
       "multi-agent",
       "collaborative"
     ],
-    "stars": 2125
+    "stars": 2214
   },
   {
     "name": "Friday",
@@ -846,7 +846,7 @@
       "orchestration",
       "open-source"
     ],
-    "stars": 163
+    "stars": 166
   },
   {
     "name": "DeepCode",
@@ -859,7 +859,7 @@
       "multi-agent",
       "orchestration"
     ],
-    "stars": 16924
+    "stars": 16929
   },
   {
     "name": "PaperOrchestra",
@@ -872,7 +872,7 @@
       "research",
       "orchestration"
     ],
-    "stars": 7654
+    "stars": 7724
   },
   {
     "name": "LoopForge",
@@ -885,7 +885,7 @@
       "orchestration",
       "coding-agents"
     ],
-    "stars": 6670
+    "stars": 6715
   },
   {
     "name": "Solace Agent Mesh",
@@ -898,7 +898,7 @@
       "event-driven",
       "multi-agent"
     ],
-    "stars": 4920
+    "stars": 4917
   },
   {
     "name": "Aixle Flow",
@@ -911,7 +911,7 @@
       "durable-execution",
       "kanban"
     ],
-    "stars": 50
+    "stars": 51
   },
   {
     "name": "kwant",
@@ -924,7 +924,7 @@
       "handoffs",
       "self-hosted"
     ],
-    "stars": 716
+    "stars": 718
   },
   {
     "name": "nib",
@@ -950,7 +950,7 @@
       "orchestration",
       "open-source"
     ],
-    "stars": 55
+    "stars": 58
   },
   {
     "name": "Agent Barn",
