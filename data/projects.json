@@ -964,5 +964,19 @@
       "open-source"
     ],
     "stars": 120
+  },
+  {
+    "name": "Locals",
+    "repo": "Generated-Computers/Locals",
+    "description": "Local multi-agent coding harness for Apple Silicon: splits a task into parts, gives each part to several agents in separate project copies, combines the best versions, and writes back only what passes the tests.",
+    "category": "swarm-coding",
+    "maintainer": "Generated-Computers",
+    "tags": [
+      "multi-agent",
+      "orchestration",
+      "open-source"
+    ],
+    "stars": 881,
+    "paper": "https://github.com/Generated-Computers/Locals/blob/main/Breaking_the_Space_Barrier.pdf"
   }
 ]
