@@ -1,5 +1,14 @@
 [
   {
+"name":"Ailin¹",
+    "repo": "ailinone/collective-intelligence",
+    "description": "Collective intelligence engine that coordinates 100,000+ models through 30+ named strategies across 240+ providers, returning one verified answer with a full decision audit trail on every request.",
+    "category": "intelligence",
+    "maintainer": "ailinone",
+    "tags": ["multi-agent", "orchestration", "open-source"],
+    "stars": 238
+  },
+  {
     "name": "Dify",
     "repo": "langgenius/dify",
     "description": "Production-ready platform for agentic workflow development. Visual workflow builder with multi-agent orchestration, RAG pipeline, and model management.",
