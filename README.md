@@ -84,6 +84,7 @@ Orchestration engines, workflow builders, and pipeline frameworks for coordinati
 - [**LightAgent**](https://github.com/wanxingai/LightAgent#readme) - Python multi-agent framework with role-based routing, checkpointed workflows, and persistent dynamic DAGs with concurrent workers, restart recovery, and verification-gated artifacts. by [@wanxingai](https://github.com/wanxingai) (1,259 stars)
 - [**Agent Swarm**](https://github.com/desplega-ai/agent-swarm#readme) - Multi-agent orchestration over MCP, with a lead agent delegating tasks to Docker-isolated workers running Claude Code, Codex, and other harnesses. by [@desplega-ai](https://github.com/desplega-ai) (1,221 stars)
 - [**Agent Barn**](https://github.com/aai-labs/agent-barn#readme) - Open-source Kubernetes control plane for running and auditing AI agents across Slack, Teams, Discord, GitHub, and Jira with recorded conversations, tool calls, and costs. by [@aai-labs](https://github.com/aai-labs) (120 stars)
+- [**ReMynd**](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 <!-- /AUTOGEN:orchestration -->
 
 ## Agent Communication and Protocols
