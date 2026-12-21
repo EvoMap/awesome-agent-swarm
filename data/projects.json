@@ -976,7 +976,20 @@
       "orchestration",
       "open-source"
     ],
-    "stars": 881,
+    "stars": 921,
     "paper": "https://github.com/Generated-Computers/Locals/blob/main/Breaking_the_Space_Barrier.pdf"
+  },
+  {
+    "name": "reevesagents",
+    "repo": "EschatiaLabs/reevesagents",
+    "description": "Runs Claude Code, Codex, Kimi, OpenCode and other coding CLIs side by side in tmux and lets one agent spawn, read and steer the others over MCP.",
+    "category": "swarm-coding",
+    "maintainer": "EschatiaLabs",
+    "tags": [
+      "coding-agents",
+      "orchestration",
+      "tmux"
+    ],
+    "stars": 409
   }
 ]
