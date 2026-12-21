@@ -1000,5 +1000,18 @@
       "tmux"
     ],
     "stars": 409
+  },
+  {
+    "name": "CodeNomad",
+    "repo": "NeuralNomadsAI/CodeNomad",
+    "description": "Native Rust OpenCode client whose Missions let a coordinator split work into dependent tasks, run independent tasks in parallel OpenCode sessions, and collect their results.",
+    "category": "swarm-coding",
+    "maintainer": "NeuralNomadsAI",
+    "tags": [
+      "opencode",
+      "missions",
+      "task-decomposition"
+    ],
+    "stars": 2716
   }
 ]
