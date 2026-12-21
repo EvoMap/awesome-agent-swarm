@@ -115,6 +115,7 @@ Emergent behavior, collective reasoning, and self-organizing multi-agent systems
 - [**Evolver**](https://github.com/EvoMap/evolver#readme) - GEP-powered self-evolution engine with opt-in EvoMap worker-pool participation and shared Genes and Capsules for collaborative agent evolution. by [@EvoMap](https://github.com/EvoMap) (8,721 stars)
 - [**ClawTeam**](https://github.com/HKUDS/ClawTeam#readme) - Agent Swarm Intelligence framework. Agents self-organize into collaborative teams with dynamic task allocation, inter-agent messaging, and git worktree isolation. by [@HKUDS](https://github.com/HKUDS) (5,565 stars)
 - [**LatentMAS**](https://github.com/Gen-Verse/LatentMAS#readme) - Latent collaboration in multi-agent systems. Agents reason and collaborate in continuous latent space instead of natural language, reducing communication overhead. by [@Gen-Verse](https://github.com/Gen-Verse) (1,226 stars)
+- [**Ailin¹**](https://github.com/ailinone/collective-intelligence#readme) - Collective intelligence engine that coordinates 100,000+ models through 30+ named strategies across 240+ providers, returning one verified answer with a full decision audit trail on every request. by [@ailinone](https://github.com/ailinone) (241 stars)
 <!-- /AUTOGEN:intelligence -->
 
 ## Role-Based Agent Teams
