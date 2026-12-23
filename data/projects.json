@@ -1017,5 +1017,19 @@
       "task-decomposition"
     ],
     "stars": 2722
+  },
+  {
+    "name": "MartLLM",
+    "repo": "AL-Global-Org/martllm",
+    "description": "MCP server and skill over a market of paid image, video, music and speech models, where a quote call returns the hard maximum cost of the next request and the call runs inside that ceiling.",
+    "category": "communication",
+    "maintainer": "al-global-tech",
+    "tags": [
+      "mcp",
+      "media",
+      "budget",
+      "paid"
+    ],
+    "stars": 1
   }
 ]
