@@ -1030,5 +1030,31 @@
       "role-teams"
     ],
     "stars": 1696
+  },
+  {
+    "name": "pi-n",
+    "repo": "zhexusun10/pi-n",
+    "description": "Local-first coding workbench powered by Pi whose Compile mode turns a goal into a Rust-validated execution graph of independent Pi sessions with Git snapshot handoffs, deterministic scheduling (2-40 workers), and optional bounded feedback edges.",
+    "category": "swarm-coding",
+    "maintainer": "zhexusun10",
+    "tags": [
+      "multi-agent",
+      "swarm-coding",
+      "orchestration"
+    ],
+    "stars": 18
+  },
+  {
+    "name": "Relay",
+    "repo": "yuzhang-zhong/Relay",
+    "description": "Local-first visual multi-agent workspace prototype with DAG task lanes, human approval checkpoints, versioned handoffs, and scoped rework impact previews (zero-dependency Node.js 22 demo and Windows Electron app; UI mostly Chinese).",
+    "category": "orchestration",
+    "maintainer": "yuzhang-zhong",
+    "tags": [
+      "orchestration",
+      "human-in-the-loop",
+      "workflow"
+    ],
+    "stars": 2
   }
 ]

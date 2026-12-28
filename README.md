@@ -84,6 +84,7 @@ Orchestration engines, workflow builders, and pipeline frameworks for coordinati
 - [**LightAgent**](https://github.com/wanxingai/LightAgent#readme) - Python multi-agent framework with role-based routing, checkpointed workflows, and persistent dynamic DAGs with concurrent workers, restart recovery, and verification-gated artifacts. by [@wanxingai](https://github.com/wanxingai) (1,260 stars)
 - [**Agent Swarm**](https://github.com/desplega-ai/agent-swarm#readme) - Multi-agent orchestration over MCP, with a lead agent delegating tasks to Docker-isolated workers running Claude Code, Codex, and other harnesses. by [@desplega-ai](https://github.com/desplega-ai) (1,252 stars)
 - [**Agent Barn**](https://github.com/aai-labs/agent-barn#readme) - Open-source Kubernetes control plane for running and auditing AI agents across Slack, Teams, Discord, GitHub, and Jira with recorded conversations, tool calls, and costs. by [@aai-labs](https://github.com/aai-labs) (121 stars)
+- [**Relay**](https://github.com/yuzhang-zhong/Relay#readme) - Local-first visual multi-agent workspace prototype with DAG task lanes, human approval checkpoints, versioned handoffs, and scoped rework impact previews (zero-dependency Node.js 22 demo and Windows Electron app; UI mostly Chinese). by [@yuzhang-zhong](https://github.com/yuzhang-zhong) (2 stars)
 <!-- /AUTOGEN:orchestration -->
 
 ## Agent Communication and Protocols
@@ -163,6 +164,7 @@ Agent swarms applied to collaborative software development and engineering workf
 - [**YYLO**](https://github.com/yylo-dev/yylo#readme) - Command-line orchestrator for coding agents with dedicated per-task branches and worktrees, receipt-backed repository changes, and independently run external review and test workflows. by [@yylo-dev](https://github.com/yylo-dev) (69 stars)
 - [**ProPR**](https://github.com/integry/propr#readme) - Self-hosted GitHub orchestration for parallel coding agents with an isolated Docker container and Git worktree per task and an automated review-and-fix loop. by [@integry](https://github.com/integry) (61 stars)
 - [**Aixle Flow**](https://github.com/AixleHQ/flow#readme) - Self-hosted Kanban board where moving a card into a column starts a Temporal workflow of coding-agent steps (Claude Code, Codex, Gemini CLI, Cursor CLI and others), each in its own container, with parallel steps, retries, human approval gates and CI gates. by [@AixleHQ](https://github.com/AixleHQ) (51 stars)
+- [**pi-n**](https://github.com/zhexusun10/pi-n#readme) - Local-first coding workbench powered by Pi whose Compile mode turns a goal into a Rust-validated execution graph of independent Pi sessions with Git snapshot handoffs, deterministic scheduling (2-40 workers), and optional bounded feedback edges. by [@zhexusun10](https://github.com/zhexusun10) (18 stars)
 - [**nib**](https://github.com/getnib/nib#readme) - Single-file Rust multi-agent kernel with detached nib run -d workers, lock-free atomic inbox messaging, and self-editable .nib/bin/ swarm hooks. by [@getnib](https://github.com/getnib) (2 stars)
 <!-- /AUTOGEN:swarm-coding -->
 
