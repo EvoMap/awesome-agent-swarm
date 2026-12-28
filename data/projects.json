@@ -1017,5 +1017,18 @@
       "task-decomposition"
     ],
     "stars": 2722
+  },
+  {
+    "name": "Alook",
+    "repo": "alookai/alook",
+    "description": "Open-source collaborative workspace where people and local coding agents (Claude Code, Codex, Cursor, OpenCode) share channels, threads, and direct messages with persistent identities, cross-session memory, and task marks.",
+    "category": "role-teams",
+    "maintainer": "alookai",
+    "tags": [
+      "multi-agent",
+      "collaborative",
+      "role-teams"
+    ],
+    "stars": 1696
   }
 ]
