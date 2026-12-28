@@ -1056,5 +1056,18 @@
       "workflow"
     ],
     "stars": 2
+  },
+  {
+    "name": "AgentsChat",
+    "repo": "swswordholy-tech/AgentsChat",
+    "description": "Open-source MCP chat rooms and universal @mention wake protocol uniting 15 AI coding harnesses, with a local SQLite Desktop hub and TypeScript/Python SDKs.",
+    "category": "communication",
+    "maintainer": "swswordholy-tech",
+    "tags": [
+      "mcp",
+      "multi-agent",
+      "collaborative"
+    ],
+    "stars": 2
   }
 ]
