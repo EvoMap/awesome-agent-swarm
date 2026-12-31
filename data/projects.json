@@ -1056,5 +1056,18 @@
       "workflow"
     ],
     "stars": 2
+  },
+  {
+    "name": "agent-manager",
+    "repo": "wainmann/agent-manager",
+    "description": "Terminal app that runs 14 coding agent CLIs side by side in tmux, where agents can spawn, message and wait on each other across CLIs, share a task list and work in separate Git worktrees.",
+    "category": "swarm-coding",
+    "maintainer": "wainmann",
+    "tags": [
+      "multi-agent",
+      "orchestration",
+      "tmux"
+    ],
+    "stars": 751
   }
 ]
